@@ -24,7 +24,7 @@ EP = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(EP)
 P, CHAPTERS, PRE = EP.P, EP.CHAPTERS, EP.PRE
 CH_PAUSE = getattr(EP, "CH_PAUSE", 2.2)
 # Schlagzeilen-Sound: impact-slam-35 fiel im Gemini-Casting 22.11. als CHEAP durch; newspaper-slap-01 = PREMIUM (Casting 27.11.2026)
-HEADLINE_SFX = getattr(EP, "HEADLINE_SFX", "impact-slam-35")
+HEADLINE_SFX = getattr(EP, "HEADLINE_SFX", "newspaper-slap-01")   # Standard seit Laurins Freigabe 29.11.2026
 
 
 

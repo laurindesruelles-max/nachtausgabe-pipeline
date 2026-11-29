@@ -100,7 +100,7 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 
 ## Erkenntnisse aus 003 (27.11.2026)
 - **2D-Motion-Clips sind jetzt in `render.py` eingebaut:** `MOTION = {zeile: (baustein, props)}` in episode.py. Diese Zeilen brauchen kein KI-Panel (spart Credits), im Seitenstreifen steht das Schlussbild des Clips, der Clip blendet über das Panel. Am Kapitelstart beginnt der Clip erst nach dem Extrablatt. 10 Clips rendern ≈ 20 Min. (Remotion) – vorher Schriften installieren: `cp assets/fonts/*.ttf ~/.fonts && fc-cache -f`, sonst Serifen-Ersatzschrift.
-- **Schlagzeilen-Sound neu:** `newspaper-slap-01` (Freesound 67034, CC0) im Gemini-Casting PREMIUM, `impact-slam-35` CHEAP. Steht als `HEADLINE_SFX` in episode.py. Auch PREMIUM: `book-drop-08` (Freesound 484904, CC0).
+- **Schlagzeilen-Sound neu:** `newspaper-slap-01` (Freesound 67034, CC0) im Gemini-Casting PREMIUM, `impact-slam-35` CHEAP. Laurin hat ihn am 29.11.2026 als Standard freigegeben (render.py + motion_na.py nutzen ihn jetzt automatisch). Auch PREMIUM: `book-drop-08` (Freesound 484904, CC0).
 - **Gemini bei Motion-Sounds:** Zähler-Tick (`clock_tick`) und Karten-Pin-Klopfen (`door-knock-01`) klangen nach „Arcade/Plopp“ → render.py lässt sie bei Motion-Clips weg.
 - **Whoosh nur noch bei echtem Bildwechsel** (Laurin 24.11.): render.py setzt keinen Whoosh mehr bei jeder Panel-Fahrt (nur mit `PANEL_WHOOSH=1`), mindestens 6 s Abstand.
 - **Musik unter Sprache ≥ 16 dB:** `DUCK = 0.68` → 16,9 dB.

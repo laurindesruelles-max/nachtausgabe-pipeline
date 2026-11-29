@@ -71,18 +71,18 @@ def sounds(k, t0=0.0):
         if q.get("counter"): ev += [(1.6, CARD, 0.3, None)]
     elif c == "flow":
         b = q.get("branch")
-        if b: bt = 0.6 + 0.75 * (b["after"] + 0.5); ev += [(bt + 0.5, "impact-slam-35", 0.5, None)]
+        if b: bt = 0.6 + 0.75 * (b["after"] + 0.5); ev += [(bt + 0.5, "newspaper-slap-01", 0.5, None)]
     elif c == "flip":
         at = q.get("at", 2.4); ev += [(at - 0.05, WH, 0.45, None), (at + 0.15, "reveal-impact-01", 0.7, None)]
     elif c == "counter":
         ev += [(0.1, "empty-banknote-counter-01", 0.16, 1.2)] if q.get("items") == "money" else [(0.1, "clock_tick", 0.25, 1.5)]
         ev += [(0.9, CARD, 0.3, None)]
     elif c == "grid":
-        ev += [(0.2, CARD, 0.2, None), (1.6, "impact-slam-35", 0.22, None)]
+        ev += [(0.2, CARD, 0.2, None), (1.6, "newspaper-slap-01", 0.22, None)]
     elif c == "bars":
         ev += [(0.4 + i * 0.35, CARD, 0.25, None) for i in range(len(q.get("bars", [])))]
     elif c == "stack":
-        ev += [(0.1 + i * 0.16, CARD, 0.28, None) for i in range(len(q.get("cards", [])))] + [(1.5, "impact-slam-35", 0.55, None)]
+        ev += [(0.1 + i * 0.16, CARD, 0.28, None) for i in range(len(q.get("cards", [])))] + [(1.5, "newspaper-slap-01", 0.55, None)]
     elif c == "phone":
         ev += [(0.15 + i * 0.4, CARD, 0.15, None) for i in range(len(q.get("messages", [])))]
     return [(t0 + t, n, g, d) for t, n, g, d in ev if t < L and g > 0]

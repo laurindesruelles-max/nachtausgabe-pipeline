@@ -61,7 +61,7 @@ Geplant nach dem Grundsatz aus `HANDWERK.md`: erst festlegen, wo überhaupt ein 
 | Taschenlampe | lighter-flick-01, Fund: scroll-unroll-01 |
 | Panel zerbricht | glass-clink-01 (Riss) + glass_shatter_01 (Bibliothek), danach Regen nur im Regen-Panel |
 | Zeitsprung-Uhr | clock_tick |
-| Schlagzeile knallt | impact-slam-35 + reveal-impact-01 + cinematic-boom-01, Musik schwillt davor an |
+| Schlagzeile knallt | **newspaper-slap-01** (von Laurin freigegeben 29.11.2026, ersetzt impact-slam-35) + reveal-impact-01 + cinematic-boom-01, Musik schwillt davor an |
 | Seite umblättern | paper-fabric-card-flip-06 |
 | Panel-Fahrt | short-video-whoosh-01 sehr leise |
 | Musik | noir_3_jagd ab 0:30 (Anfang zu leise), durchgehend, Anschwellen vor Enthüllungen |
