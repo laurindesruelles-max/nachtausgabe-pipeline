@@ -1,0 +1,2099 @@
+[
+ {
+  "satz": "Ein Mann im dunklen Anzug steht an der offenen Hecktreppe eines Flugzeugs. Unter ihm: Nacht, Wolken und rund 3000 Meter Tiefe.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Flug 305 · 24. November 1971 · über Washington – Zeile 1: Ein Mann im dunklen Anzug steht an der offenen Hecktreppe ei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 1) – Zeile 1: Ein Mann im dunklen Anzug steht an der offenen Hecktreppe ei",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 1) – Zeile 1: Ein Mann im dunklen Anzug steht an der offenen Hecktreppe ei",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Auf dem Rücken trägt er einen Fallschirm. Um die Hüfte einen Beutel mit 200000 Dollar.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: 200.000 Dollar · ein Fallschirm – Zeile 2: Auf dem Rücken trägt er einen Fallschirm. Um die Hüfte einen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 2) – Zeile 2: Auf dem Rücken trägt er einen Fallschirm. Um die Hüfte einen",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Dann springt er. Und niemand sieht ihn jemals wieder.",
+  "sek": 2.4,
+  "zeigt": "Schlagzeile knallt: SPURLOS – Zeile 3: Dann springt er. Und niemand sieht ihn jemals wieder.",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wer",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 3) – Zeile 3: Dann springt er. Und niemand sieht ihn jemals wieder.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Die Welt kennt ihn als D. B. Cooper. Doch so hat er sich nie genannt.",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 4) – Zeile 4: Die Welt kennt ihn als D. B. Cooper. Doch so hat er sich nie",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 4) – Zeile 4: Die Welt kennt ihn als D. B. Cooper. Doch so hat er sich nie",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "45 Jahre lang sucht das FBI nach ihm. Hunderte Verdächtige, ein Geldfund im Sand, eine Krawatte voller Spuren.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: 45 Jahre Ermittlungen – Zeile 5: Fünfundvierzig Jahre lang sucht das FBI nach ihm. Hunderte V",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 5) – Zeile 5: Fünfundvierzig Jahre lang sucht das FBI nach ihm. Hunderte V",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 5) – Zeile 5: Fünfundvierzig Jahre lang sucht das FBI nach ihm. Hunderte V",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wer war der Mann aus der letzten Reihe? Und hat er diesen Sprung überhaupt überlebt?",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 6) – Zeile 6: Wer war der Mann aus der letzten Reihe? Und hat er diesen Sp",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:ueberlebt",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 6) – Zeile 6: Wer war der Mann aus der letzten Reihe? Und hat er diesen Sp",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Heute Nacht erfährst du, wie die Entführung ablief, welche Spuren er hinterließ und warum der Fall bis heute offen ist. Das ist die Geschichte der heutigen Nachtausgabe.",
+  "sek": 4.1,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie die Entführung ablief, welche S",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie die Entführung ablief, welche S",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 7: Heute Nacht erfährst du, wie die Entführung ablief, welche S",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Portland im Nordwesten der USA. Mittwoch, der 24. November 1971. Der Tag vor Thanksgiving.",
+  "sek": 3.3,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER PASSAGIER – Zeile 8: Portland im Nordwesten der USA. Mittwoch, der vierundzwanzig",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "2D-Grafik im Panel: 24. NOVEMBER 1971 – Zeile 8: Portland im Nordwesten der USA. Mittwoch, der vierundzwanzig",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 8: Portland im Nordwesten der USA. Mittwoch, der vierundzwanzig",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Am Flughafen kauft ein Mann ein Ticket nach Seattle. Nur Hinflug, bar bezahlt.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Flughafen Portland · Ticketschalter – Zeile 9: Am Flughafen kauft ein Mann ein Ticket nach Seattle. Nur Hin",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 9) – Zeile 9: Am Flughafen kauft ein Mann ein Ticket nach Seattle. Nur Hin",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Auf dem Ticket steht der Name Dan Cooper.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: „Dan Cooper“ – Zeile 10: Auf dem Ticket steht der Name Dan Cooper.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 10) – Zeile 10: Auf dem Ticket steht der Name Dan Cooper.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Er ist etwa Mitte vierzig. Dunkles Haar, dunkler Anzug, weißes Hemd, eine schmale schwarze Krawatte.",
+  "sek": 3.6,
+  "zeigt": "Fahndungsplakat: DAN COOPER – Zeile 11: Er ist etwa Mitte vierzig. Dunkles Haar, dunkler Anzug, weiß",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 11) – Zeile 11: Er ist etwa Mitte vierzig. Dunkles Haar, dunkler Anzug, weiß",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "In der Hand trägt er einen schwarzen Aktenkoffer.",
+  "sek": 2.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 12) – Zeile 12: In der Hand trägt er einen schwarzen Aktenkoffer.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 12: In der Hand trägt er einen schwarzen Aktenkoffer.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "An Bord der Boeing 727 setzt er sich ganz nach hinten. Letzte Reihe, Platz 18 E.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Letzte Reihe · Platz 18 E – Zeile 13: An Bord der Boeing siebenhundertsiebenundzwanzig setzt er si",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 13) – Zeile 13: An Bord der Boeing siebenhundertsiebenundzwanzig setzt er si",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Um 14:50 Uhr hebt Flug 305 ab. Bis Seattle sind es nur etwa 30 Minuten.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Portland · 14:50 Uhr – Zeile 14: Um vierzehn Uhr fünfzig hebt Flug dreihundertfünf ab. Bis Se",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 14) – Zeile 14: Um vierzehn Uhr fünfzig hebt Flug dreihundertfünf ab. Bis Se",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Der Mann bestellt einen Bourbon mit Soda und zündet sich eine Zigarette an.",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 15) – Zeile 15: Der Mann bestellt einen Bourbon mit Soda und zündet sich ein",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 15) – Zeile 15: Der Mann bestellt einen Bourbon mit Soda und zündet sich ein",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Dann reicht er der Flugbegleiterin Florence Schaffner einen kleinen Zettel.",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 16) – Zeile 16: Dann reicht er der Flugbegleiterin Florence Schaffner einen ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 16: Dann reicht er der Flugbegleiterin Florence Schaffner einen ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Sie hält ihn für die Telefonnummer eines Verehrers und steckt ihn ungelesen weg.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 17) – Zeile 17: Sie hält ihn für die Telefonnummer eines Verehrers und steck",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 17: Sie hält ihn für die Telefonnummer eines Verehrers und steck",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Da flüstert der Mann ihr zu, sie solle den Zettel besser lesen. Er habe eine Bombe.",
+  "sek": 3.8,
+  "zeigt": "Sprechblase: ['Lesen Sie den Zettel lieber.', 'Ich habe eine Bombe.'] – Zeile 18: Da flüstert der Mann ihr zu, sie solle den Zettel besser les",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 18) – Zeile 18: Da flüstert der Mann ihr zu, sie solle den Zettel besser les",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Auf dem Zettel steht in sauberen Großbuchstaben: Ich habe eine Bombe in meinem Koffer. Setzen Sie sich zu mir.",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: BOMBE AN BORD – Zeile 19: Auf dem Zettel steht in sauberen Großbuchstaben: Ich habe ei",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 19) – Zeile 19: Auf dem Zettel steht in sauberen Großbuchstaben: Ich habe ei",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 19: Auf dem Zettel steht in sauberen Großbuchstaben: Ich habe ei",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Er öffnet den Koffer einen Spalt. Darin: Drähte, eine große Batterie und 8 rote Stangen, die aussehen wie Dynamit.",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 20) – Zeile 20: Er öffnet den Koffer einen Spalt. Darin: Drähte, eine große ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 20: Er öffnet den Koffer einen Spalt. Darin: Drähte, eine große ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 20: Er öffnet den Koffer einen Spalt. Darin: Drähte, eine große ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Dann nennt er seine Forderungen. Zweihunderttausend Dollar, nur in Zwanzig-Dollar-Scheinen.",
+  "sek": 2.6,
+  "zeigt": "2D-Grafik im Panel: DIE FORDERUNG NUR IN 20-DOLLAR-SCHEINEN – Zeile 21: Dann nennt er seine Forderungen. Zweihunderttausend Dollar, ",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 21: Dann nennt er seine Forderungen. Zweihunderttausend Dollar, ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Dazu vier Fallschirme. Und ein Tankwagen, der in Seattle bereitsteht.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Seattle-Tacoma · Flughafen – Zeile 22: Dazu vier Fallschirme. Und ein Tankwagen, der in Seattle ber",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 22) – Zeile 22: Dazu vier Fallschirme. Und ein Tankwagen, der in Seattle ber",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Warum vier Fallschirme für einen einzigen Mann? Die Antwort macht den Ermittlern Angst.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: DIE FORDERUNGEN – Zeile 23: Warum vier Fallschirme für einen einzigen Mann? Die Antwort ",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:vier",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 23: Warum vier Fallschirme für einen einzigen Mann? Die Antwort ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Vier Schirme bedeuten: Er könnte jemanden aus der Crew zwingen, mit ihm zu springen.",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 24) – Zeile 24: Vier Schirme bedeuten: Er könnte jemanden aus der Crew zwing",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 24) – Zeile 24: Vier Schirme bedeuten: Er könnte jemanden aus der Crew zwing",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8
+ },
+ {
+  "satz": "Im Cockpit meldet der Pilot William Scott die Entführung. Die Fluggesellschaft entscheidet schnell: Sie zahlt.",
+  "sek": 3.4,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE ÜBERGABE – Zeile 25: Im Cockpit meldet der Pilot William Scott die Entführung. Di",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Captain William Scott – Zeile 25: Im Cockpit meldet der Pilot William Scott die Entführung. Di",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 25) – Zeile 25: Im Cockpit meldet der Pilot William Scott die Entführung. Di",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Damit Geld und Fallschirme besorgt werden können, kreist die Maschine rund 2 Stunden über der Bucht vor Seattle.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: rund 2 Stunden Warteschleife – Zeile 26: Damit Geld und Fallschirme besorgt werden können, kreist die",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 26) – Zeile 26: Damit Geld und Fallschirme besorgt werden können, kreist die",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 26) – Zeile 26: Damit Geld und Fallschirme besorgt werden können, kreist die",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Die übrigen Passagiere ahnen nichts. Man erzählt ihnen von einem kleinen technischen Problem.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: „ein kleines technisches Problem“ – Zeile 27: Die übrigen Passagiere ahnen nichts. Man erzählt ihnen von e",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 27) – Zeile 27: Die übrigen Passagiere ahnen nichts. Man erzählt ihnen von e",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Unten in Seattle stapeln Bankangestellte das Geld. 10000 Scheine, fast 9 Kilogramm schwer.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: DAS LÖSEGELD CA. 8,6 KG · NUMMERN AUF MIKROFILM – Zeile 28: Unten in Seattle stapeln Bankangestellte das Geld. Zehntause",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 28: Unten in Seattle stapeln Bankangestellte das Geld. Zehntause",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Vorher fotografiert das FBI jede einzelne Seriennummer auf Mikrofilm.",
+  "sek": 2.4,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 29) – Zeile 29: Vorher fotografiert das FBI jede einzelne Seriennummer auf M",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 29) – Zeile 29: Vorher fotografiert das FBI jede einzelne Seriennummer auf M",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Um 17:46 Uhr landet Flug 305 in Seattle. Weit weg vom Terminal, auf einem schwach beleuchteten Teil des Flugfelds.",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: Seattle · 17:46 Uhr – Zeile 30: Um siebzehn Uhr sechsundvierzig landet Flug dreihundertfünf ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 30) – Zeile 30: Um siebzehn Uhr sechsundvierzig landet Flug dreihundertfünf ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 30: Um siebzehn Uhr sechsundvierzig landet Flug dreihundertfünf ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Die Flugbegleiterin Tina Mucklow holt Geld und Fallschirme an Bord. Im Tausch lässt der Entführer alle 36 Passagiere gehen.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Tina Mucklow, Flugbegleiterin – Zeile 31: Die Flugbegleiterin Tina Mucklow holt Geld und Fallschirme a",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:vier",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 31) – Zeile 31: Die Flugbegleiterin Tina Mucklow holt Geld und Fallschirme a",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 31: Die Flugbegleiterin Tina Mucklow holt Geld und Fallschirme a",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Auch zwei Flugbegleiterinnen dürfen aussteigen. An Bord bleiben nur er, die drei Männer im Cockpit und Tina Mucklow.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: 36 Passagiere frei – Zeile 32: Auch zwei Flugbegleiterinnen dürfen aussteigen. An Bord blei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 32) – Zeile 32: Auch zwei Flugbegleiterinnen dürfen aussteigen. An Bord blei",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 32) – Zeile 32: Auch zwei Flugbegleiterinnen dürfen aussteigen. An Bord blei",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Mucklow wird später sagen, er sei nicht nervös gewesen. Er habe eher nett gewirkt.",
+  "sek": 3.4,
+  "zeigt": "Sprechblase: ['Er war nicht nervös.', 'Eher nett.'] – Zeile 33: Mucklow wird später sagen, er sei nicht nervös gewesen. Er h",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 33) – Zeile 33: Mucklow wird später sagen, er sei nicht nervös gewesen. Er h",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Doch der Mann kennt sich auffällig gut aus. Er verlangt einen Flug mit niedrigem Tempo, unter 3000 Metern Höhe und mit ausgefahrenem Fahrwerk.",
+  "sek": 3.5,
+  "zeigt": "2D-Grafik im Panel: SEINE ANWEISUNGEN – Zeile 34: Doch der Mann kennt sich auffällig gut aus. Er verlangt eine",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 34: Doch der Mann kennt sich auffällig gut aus. Er verlangt eine",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 34: Doch der Mann kennt sich auffällig gut aus. Er verlangt eine",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Die Landeklappen auf 15 Grad. Die Kabine ohne Druck.",
+  "sek": 2.4,
+  "zeigt": "Erzählkästchen: Klappen 15 Grad · Fahrwerk draußen – Zeile 35: Die Landeklappen auf fünfzehn Grad. Die Kabine ohne Druck.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 35) – Zeile 35: Die Landeklappen auf fünfzehn Grad. Die Kabine ohne Druck.",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Und noch etwas: Die hintere Treppe der Boeing lässt sich im Flug öffnen. Er scheint das zu wissen.",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 36) – Zeile 36: Und noch etwas: Die hintere Treppe der Boeing lässt sich im ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wissen",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 36) – Zeile 36: Und noch etwas: Die hintere Treppe der Boeing lässt sich im ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 36: Und noch etwas: Die hintere Treppe der Boeing lässt sich im ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Sein Ziel: Mexiko-Stadt, mit einem Tankstopp in Reno.",
+  "sek": 2.2,
+  "zeigt": "2D-Grafik im Panel: DAS ZIEL – Zeile 37: Sein Ziel: Mexiko-Stadt, mit einem Tankstopp in Reno.",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 37: Sein Ziel: Mexiko-Stadt, mit einem Tankstopp in Reno.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Um 19:40 Uhr hebt die Maschine wieder ab. In eine kalte, mondlose Nacht. Und nur einer an Bord weiß, wie dieser Flug enden soll.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Seattle · 19:40 Uhr – Zeile 38: Um neunzehn Uhr vierzig hebt die Maschine wieder ab. In eine",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 38) – Zeile 38: Um neunzehn Uhr vierzig hebt die Maschine wieder ab. In eine",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 38) – Zeile 38: Um neunzehn Uhr vierzig hebt die Maschine wieder ab. In eine",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Wenige Minuten nach dem Start schickt er Tina Mucklow ins Cockpit. Sie soll den Vorhang hinter sich schließen und nicht zurückkommen.",
+  "sek": 3.2,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER SPRUNG – Zeile 39: Wenige Minuten nach dem Start schickt er Tina Mucklow ins Co",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 39) – Zeile 39: Wenige Minuten nach dem Start schickt er Tina Mucklow ins Co",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 39: Wenige Minuten nach dem Start schickt er Tina Mucklow ins Co",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Licht im Panel flackert – Zeile 39: Wenige Minuten nach dem Start schickt er Tina Mucklow ins Co",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Das Letzte, was sie sieht: Der Mann bindet sich den Geldbeutel um die Hüfte.",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 40) – Zeile 40: Das Letzte, was sie sieht: Der Mann bindet sich den Geldbeut",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 40: Das Letzte, was sie sieht: Der Mann bindet sich den Geldbeut",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Gegen 20 Uhr leuchtet im Cockpit ein Warnlicht. Die hintere Treppe ist offen.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: ca. 20:00 Uhr · Treppe offen – Zeile 41: Gegen acht Uhr abends leuchtet im Cockpit ein Warnlicht. Die",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:sprung",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 41) – Zeile 41: Gegen acht Uhr abends leuchtet im Cockpit ein Warnlicht. Die",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Die Crew fragt über die Sprechanlage, ob sie helfen kann. Die Antwort ist ein knappes Nein.",
+  "sek": 3.8,
+  "zeigt": "Sprechblase: ['Nein!'] – Zeile 42: Die Crew fragt über die Sprechanlage, ob sie helfen kann. Di",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 42) – Zeile 42: Die Crew fragt über die Sprechanlage, ob sie helfen kann. Di",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Um 20:13 Uhr hebt sich plötzlich das Heck der Maschine. Die Piloten müssen gegensteuern.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: 20:13 Uhr – Zeile 43: Um zwanzig Uhr dreizehn hebt sich plötzlich das Heck der Mas",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 43) – Zeile 43: Um zwanzig Uhr dreizehn hebt sich plötzlich das Heck der Mas",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Für die Ermittler ist das der Moment des Sprungs. Irgendwo über den Wäldern im Südwesten des Bundesstaats Washington.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: DER SPRUNG · VERMUTET – Zeile 44: Für die Ermittler ist das der Moment des Sprungs. Irgendwo ü",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:sprung",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 44: Für die Ermittler ist das der Moment des Sprungs. Irgendwo ü",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 44: Für die Ermittler ist das der Moment des Sprungs. Irgendwo ü",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Draußen ist es stockdunkel. Kein Mond, dichte Wolken, eisiger Wind.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Kein Mond · dichte Wolken – Zeile 45: Draußen ist es stockdunkel. Kein Mond, dichte Wolken, eisige",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 45) – Zeile 45: Draußen ist es stockdunkel. Kein Mond, dichte Wolken, eisige",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Er trägt einen Regenmantel und Halbschuhe. Keinen Helm, keine Ausrüstung für eine Landung im Wald.",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 46) – Zeile 46: Er trägt einen Regenmantel und Halbschuhe. Keinen Helm, kein",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wissen",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 46) – Zeile 46: Er trägt einen Regenmantel und Halbschuhe. Keinen Helm, kein",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Um 23:02 Uhr landet die Maschine in Reno. Die Hecktreppe hängt immer noch offen nach unten.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DIE NACHT · 24.11.1971 – Zeile 47: Um dreiundzwanzig Uhr zwei landet die Maschine in Reno. Die ",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 47: Um dreiundzwanzig Uhr zwei landet die Maschine in Reno. Die ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Bewaffnete Beamte durchsuchen die Kabine. Sie ist leer.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: Reno · 23:02 Uhr – Zeile 48: Bewaffnete Beamte durchsuchen die Kabine. Sie ist leer.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wo",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Schlagzeile knallt: DIE KABINE IST LEER – Zeile 48: Bewaffnete Beamte durchsuchen die Kabine. Sie ist leer.",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Zurück bleiben eine schwarze Krawatte mit Krawattenklammer, 8 Zigarettenstummel und zwei der vier Fallschirme.",
+  "sek": 3.4,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 49) – Zeile 49: Zurück bleiben eine schwarze Krawatte mit Krawattenklammer, ",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 49) – Zeile 49: Zurück bleiben eine schwarze Krawatte mit Krawattenklammer, ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "In den Zeitungen wird aus Dan Cooper bald D. B. Cooper. Ein Fehler der Presse, den niemand mehr korrigiert.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: – Zeile 50: In den Zeitungen wird aus Dan Cooper bald D. B. Cooper. Ein ",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 50: In den Zeitungen wird aus Dan Cooper bald D. B. Cooper. Ein ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 50: In den Zeitungen wird aus Dan Cooper bald D. B. Cooper. Ein ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Suchtrupps durchkämmen monatelang die Wälder. Sie finden keinen Schirm, keinen Mann und keinen einzigen Dollar.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Frühjahr 1972 · Suche in den Wäldern – Zeile 51: Suchtrupps durchkämmen monatelang die Wälder. Sie finden kei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 51) – Zeile 51: Suchtrupps durchkämmen monatelang die Wälder. Sie finden kei",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 39
+ },
+ {
+  "satz": "Fünf Jahre nach der Tat klagt eine Grand Jury in Portland einen Unbekannten an. Damit die Tat nicht verjährt.",
+  "sek": 4.0,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE SPUR IM SAND – Zeile 52: Fünf Jahre nach der Tat klagt eine Grand Jury in Portland ei",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 1976 – Zeile 52: Fünf Jahre nach der Tat klagt eine Grand Jury in Portland ei",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 52) – Zeile 52: Fünf Jahre nach der Tat klagt eine Grand Jury in Portland ei",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Danach bleibt die Spur kalt. Bis zum 10. Februar 1980.",
+  "sek": 2.6,
+  "zeigt": "Zeitsprung-Uhr: 1980 – Zeile 53: Danach bleibt die Spur kalt. Bis zum zehnten Februar neunzeh",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:geld",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 53) – Zeile 53: Danach bleibt die Spur kalt. Bis zum zehnten Februar neunzeh",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Eine Familie macht Rast am Ufer des Columbia-Flusses. Der 8-jährige Brian Ingram schiebt Sand für ein Lagerfeuer zusammen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Tena Bar · Columbia-Fluss · 10. Februar 1980 – Zeile 54: Eine Familie macht Rast am Ufer des Columbia-Flusses. Der ac",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 54) – Zeile 54: Eine Familie macht Rast am Ufer des Columbia-Flusses. Der ac",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 54) – Zeile 54: Eine Familie macht Rast am Ufer des Columbia-Flusses. Der ac",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Er stößt auf drei verrottete Bündel Geldscheine. Zusammen 5800 Dollar.",
+  "sek": 2.6,
+  "zeigt": "2D-Grafik im Panel: 10. FEBRUAR 1980 3 BÜNDEL · COLUMBIA-FLUSS – Zeile 55: Er stößt auf drei verrottete Bündel Geldscheine. Zusammen fü",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 55: Er stößt auf drei verrottete Bündel Geldscheine. Zusammen fü",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Das FBI vergleicht die Seriennummern. Es ist das Lösegeld von Flug 305.",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: ES IST DAS LÖSEGELD – Zeile 56: Das FBI vergleicht die Seriennummern. Es ist das Lösegeld vo",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:geld",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 56) – Zeile 56: Das FBI vergleicht die Seriennummern. Es ist das Lösegeld vo",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Doch der Fund wirft neue Fragen auf. Wie kommt das Geld an dieses Ufer, viele Kilometer von der vermuteten Absprungstelle entfernt?",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Fundort ≠ vermutete Absprungzone – Zeile 57: Doch der Fund wirft neue Fragen auf. Wie kommt das Geld an d",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fundort",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 57) – Zeile 57: Doch der Fund wirft neue Fragen auf. Wie kommt das Geld an d",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 57) – Zeile 57: Doch der Fund wirft neue Fragen auf. Wie kommt das Geld an d",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Und der Rest? Mehr als 190000 Dollar sind bis heute verschwunden.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: über 190.000 Dollar fehlen – Zeile 58: Und der Rest? Mehr als hundertneunzigtausend Dollar sind bis",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wo",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 58) – Zeile 58: Und der Rest? Mehr als hundertneunzigtausend Dollar sind bis",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Schon bis 1976 hatte das FBI über 800 Verdächtige geprüft.",
+  "sek": 2.6,
+  "zeigt": "2D-Grafik im Panel: BIS 1976 VERDÄCHTIGE GEPRÜFT – Zeile 59: Schon bis neunzehnhundertsechsundsiebzig hatte das FBI über ",
+  "animation": "GESUCHT-Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 59: Schon bis neunzehnhundertsechsundsiebzig hatte das FBI über ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Der bekannteste heißt Richard McCoy. Weniger als fünf Monate nach Cooper entführt er ebenfalls eine Boeing 727.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Richard McCoy · April 1972 – Zeile 60: Der bekannteste heißt Richard McCoy. Weniger als fünf Monate",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:mccoy",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 60) – Zeile 60: Der bekannteste heißt Richard McCoy. Weniger als fünf Monate",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Er erpresst 500000 Dollar und springt mit dem Fallschirm über Utah ab. Zwei Tage später wird er festgenommen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Utah · festgenommen 2 Tage später – Zeile 61: Er erpresst fünfhunderttausend Dollar und springt mit dem Fa",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 61) – Zeile 61: Er erpresst fünfhunderttausend Dollar und springt mit dem Fa",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 61) – Zeile 61: Er erpresst fünfhunderttausend Dollar und springt mit dem Fa",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Doch er passt nicht zu den Beschreibungen der Flugbegleiterinnen von Flug 305. Das FBI schließt ihn als Cooper aus.",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: AUSGESCHLOSSEN – Zeile 62: Doch er passt nicht zu den Beschreibungen der Flugbegleiteri",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 62) – Zeile 62: Doch er passt nicht zu den Beschreibungen der Flugbegleiteri",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 62) – Zeile 62: Doch er passt nicht zu den Beschreibungen der Flugbegleiteri",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Cooper hat Nachahmer. Allein im Jahr danach versuchen es mehr als ein Dutzend Männer mit seinem Trick.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: 1972 · mehr als ein Dutzend Nachahmer – Zeile 63: Cooper hat Nachahmer. Allein im Jahr danach versuchen es meh",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 63) – Zeile 63: Cooper hat Nachahmer. Allein im Jahr danach versuchen es meh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Cooper und seine Nachahmer verändern das Fliegen. Bald kommen Metalldetektoren und Kontrollen des Gepäcks.",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 64) – Zeile 64: Cooper und seine Nachahmer verändern das Fliegen. Bald komme",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 64: Cooper und seine Nachahmer verändern das Fliegen. Bald komme",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Und die Luftfahrtbehörde schreibt für die Boeing 727 eine kleine Klappe vor, die die Hecktreppe im Flug blockiert. Man nennt sie nach ihm.",
+  "sek": 3.5,
+  "zeigt": "Erzählkästchen: die „Cooper Vane“ – Zeile 65: Und die Luftfahrtbehörde schreibt für die Boeing siebenhunde",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 65) – Zeile 65: Und die Luftfahrtbehörde schreibt für die Boeing siebenhunde",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 65: Und die Luftfahrtbehörde schreibt für die Boeing siebenhunde",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "2001 nimmt das FBI DNA-Proben von der Krawatte. Es entsteht ein Teilprofil. Doch ob es von dem Entführer stammt, ist nicht bewiesen.",
+  "sek": 3.4,
+  "zeigt": "Zeitsprung-Uhr: 2001 – Zeile 66: Zweitausendeins nimmt das FBI DNA-Proben von der Krawatte. E",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:mccoy",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 66) – Zeile 66: Zweitausendeins nimmt das FBI DNA-Proben von der Krawatte. E",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 66: Zweitausendeins nimmt das FBI DNA-Proben von der Krawatte. E",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Im Juli 2016 gibt das FBI auf. Nach 45 Jahren endet die aktive Suche.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Juli 2016 – Zeile 67: Im Juli zweitausendsechzehn gibt das FBI auf. Nach fünfundvi",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wer",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Schlagzeile knallt: FALL EINGESTELLT – Zeile 67: Im Juli zweitausendsechzehn gibt das FBI auf. Nach fünfundvi",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Es gibt drei Deutungen. Er starb beim Sprung in den Wäldern. Er überlebte und versteckte das Geld. Oder er war ein Mann, den nie jemand verdächtigt hat.",
+  "sek": 4.1,
+  "zeigt": "2D-Grafik im Panel: DREI DEUTUNGEN – Zeile 68: Es gibt drei Deutungen. Er starb beim Sprung in den Wäldern.",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:ueberlebt",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 68: Es gibt drei Deutungen. Er starb beim Sprung in den Wäldern.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 68: Es gibt drei Deutungen. Er starb beim Sprung in den Wäldern.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Was glaubst du: Hat D. B. Cooper den Sprung überlebt? Schreib es in die Kommentare.",
+  "sek": 3.6,
+  "zeigt": "Sprechblase: ['Hat er überlebt?', 'Schreib es in die Kommentare!'] – Zeile 69: Was glaubst du: Hat D. B. Cooper den Sprung überlebt? Schrei",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:deutung",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 69) – Zeile 69: Was glaubst du: Hat D. B. Cooper den Sprung überlebt? Schrei",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Abonnieren · Glocke aktivieren – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 52
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 70) – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 52
+ }
+]

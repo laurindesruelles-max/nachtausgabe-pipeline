@@ -1,0 +1,9 @@
+# Sound-Check final.mp4
+
+- Lautheit: -15.3 LUFS (Ziel −14 ±1,5), True Peak -1.9 dBTP (Ziel ≤ −1)
+- Effektdichte: nur mit --cues (Effektliste der Engine)
+- Sync zu den Schnitten: 97 cuts: 33% have an onset within 1 frame (chance 38%), 70% within 100 ms, median |offset| 54 ms; 4% land on a strong accent (>= 12 dB over the bed) within 1 frame (chance 8%); 2 met by a whoosh / riser peak; 8 only by a level peak (soft whoosh / swell?); 19 without a hit: 0:22
+- Bildbogen: /home/claude/nachtausgabe-pipeline/videos/004-db-cooper/qa_sound/sheet.png (mit Read ansehen)
+
+## Earshot-Hörprotokoll
+mix.wav: 0:00.00-9:39.53 (579.5 s). Loudness -15.3 LUFS integrated, true peak -1.9 dBTP, LRA 4.1 LU; loudest 0:59.50-1:02.50 (-11.4 LUFS short-term). No steady beat grid (pulse clarity 0.09 < 0.15). 5 section(s): 0:00.00-1:53.85 jazz music, vocal chop, confident and cool | voice: voice-over narration; 1:53.85-3:18.80 inspirational corporate background music, vocal chop, confident and cool; 3:18.80-5:09.10 inspirational corporate background music?, vocal chop, confident and cool; 5:09.10-7:01.15 inspirational corporate background music, vocal chop, confident and cool | also: didgeridoo (AST) | voice: voice-over narration; 7:01.15-9:39.53 inspirational corporate background music, vocal chop, confident and cool | also: cattle, bovinae, livestock, farm animals, working animals, moo (AST) | voice: voice-over narration. 3423 events (5.9/s); 20 tagged (8 note, 4 voice, 4 drum, 1 key, 1 foley, 1 whoosh, 1 hit; tags are hints). Strongest accents over a running bed: 0:00.72 +36 dB, 5:09.23 +33 dB, 7:51.35 +32 dB. Sync to 97 cuts: 33% have an onset within 1 frame (chance 38%), 70% within 100 ms, median |offset| 54 ms; 4% land on a strong accent (>= 12 dB over the bed) within 1 frame (chance 8%); 2 met by a whoosh / riser peak; 8 only by a level peak (soft whoosh / swell?); 19 without a hit: 0:22.60, 0:24.93, 0:31.13, 1:36.10, 1:49.47, 2:03.20.

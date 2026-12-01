@@ -50,6 +50,7 @@
 | 001 | 18.11.2026 | Der mächtigste Gangster Amerikas – gestürzt von einem Buchhalter | 8:10 | ~110 (inkl. einmalig Musikbibliothek) |
 | 002 | 21.11.2026 | Der perfekte Raub, der zur tödlichen Falle wurde (Lufthansa-Raub 1978) | 8:56 | ~100 (Bilder 0,75 statt 0,25!) |
 | 003 | 27.11.2026 | Vier Minuten, 113 Millionen: Der Coup im Grünen Gewölbe (Upload So 29.11., 20:00) | 9:58 | ~100 (64 Bilder à 0,75 + 76 Sprachzeilen) |
+| 004 | 01.12.2026 | Er sprang mit 200.000 Dollar aus einem Flugzeug – und verschwand für immer (D. B. Cooper, Upload Do 03.12., 20:00) | 9:39 | 138 (61 Bilder à 0,75 ≈ 46 + 80 Sprachzeilen ≈ 92) |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -110,3 +111,10 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - Sterling spricht „kurz“ am Satzanfang wie „Kürbs/Kürzt“ → „Wenige Minuten vor …“, „Wenig später …“.
 - Video wurde 9:58 lang (Ziel 9:30): 72 Zeilen mit ~1.050 Wörtern sind die Obergrenze; Hook 83 s statt ≤ 75 s – beim nächsten Mal 8 statt 10 Hook-Zeilen.
 - **Kosten bleiben ~100 Credits** (Bilder 0,75). Für 40–50 Credits müsste Laurin entscheiden: weniger Panels (mehr Motion-Clips statt Bildern) oder ein billigeres Bildmodell.
+
+## Erkenntnisse aus 004 (01.12.2026)
+- **Motion-Clips hatten Glitch-Bilder:** Remotion mit `concurrency: 2` lieferte in jedem Clip 10–35 % kaputte Frames (Seite als 3×3-Kachel verkleinert). Mit `concurrency: 1` sauber und kaum langsamer (≈ 1,5 Min. pro Clip). `render.mjs` nutzt jetzt 1 (`MCONC` überschreibt). Prüfen: jeden Clip Frame für Frame lesen (cv2), Zeilen mit > 85 % dunklen Pixeln mitten im Bild = Kachel-Glitch. Seek-Frames (ffmpeg -ss) sind dafür kein Beweis.
+- Sterling: „Bourbon“ → „Birben“ (→ „Whiskey“), „Suchtrupps/Suchmannschaften“ → „Süd…“ (→ „Monatelang wird gesucht“), „Darin:“ → „Darwin“, „Vier Schirme“ am Satzanfang → „Wir“, „zwanzig Uhr dreizehn“ → „20.03“ (→ „dreizehn Minuten nach acht“), „Zigarettenstummel“ verschluckt. „D. B. Cooper“ spricht er sauber.
+- Higgsfield NSFW: Koffer mit „dynamite/red sticks“ und „baumelnde Schuhe über dem Wald“ wurden blockiert → „tangle of wires, battery, red tubes“, „skydiver … adventurous mood“.
+- Faktencheck vor dem Einsprechen: 0 MUSS, 6 Präzisierungen (Vorhang statt Tür, Familie machte Rast/Lagerfeuer statt Picknick, „mehr als ein Dutzend“ Nachahmer, Kontrollen als Folge der ganzen Entführungswelle, Cooper-Klappe erst nach Nachahmern vorgeschrieben).
+- 12 Motion-Clips statt Panels sparen 9 Bilder; Kosten trotzdem 138 Credits – die Stimme (Eleven v4, ≈ 1,15 pro Zeile) ist inzwischen der größte Posten, nicht die Bilder. Für 40–50 Credits weiter Laurins Entscheidung nötig (billigeres Bildmodell oder ~30 Panels + mehr Motion).
