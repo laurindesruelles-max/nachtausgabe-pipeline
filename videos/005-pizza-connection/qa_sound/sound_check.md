@@ -1,0 +1,9 @@
+# Sound-Check final.mp4
+
+- Lautheit: -15.2 LUFS (Ziel −14 ±1,5), True Peak -1.2 dBTP (Ziel ≤ −1)
+- Effektdichte: nur mit --cues (Effektliste der Engine)
+- Sync zu den Schnitten: 109 cuts: 41% have an onset within 1 frame (chance 40%), 82% within 100 ms, median |offset| 38 ms; 7% land on a strong accent (>= 12 dB over the bed) within 1 frame (chance 8%); 7 only by a level peak (soft whoosh / swell?); 13 without a hit: 0:24
+- Bildbogen: videos/005-pizza-connection/qa_sound/sheet.png (mit Read ansehen)
+
+## Earshot-Hörprotokoll
+mix.wav: 0:00.00-10:15.83 (615.8 s). Loudness -15.2 LUFS integrated, true peak -1.2 dBTP, LRA 4.2 LU; loudest 1:19.00-1:22.00 (-11.0 LUFS short-term). No steady beat grid (pulse clarity 0.13 < 0.15). 5 section(s): 0:00.00-1:33.31 jazz music?, vocal chop, confident and cool | also: typewriter (AST) | voice: voice-over narration; 1:33.31-3:13.88 inspirational corporate background music?, pizzicato strings | voice: voice-over narration; 3:13.88-4:05.12 inspirational corporate background music, vocal chop; 4:05.12-8:50.52 inspirational corporate background music?, vocal chop, confident and cool | voice: voice-over narration; 8:50.52-10:15.83 inspirational corporate background music, vocal chop, confident and cool. 3814 events (6.2/s); 20 tagged (4 note, 4 ui, 4 key, 3 hit, 3 voice, 2 drum; tags are hints). Strongest accents over a running bed: 0:00.72 +36 dB, 4:47.10 +35 dB, 4:41.31 +32 dB. Sync to 109 cuts: 41% have an onset within 1 frame (chance 40%), 82% within 100 ms, median |offset| 38 ms; 7% land on a strong accent (>= 12 dB over the bed) within 1 frame (chance 8%); 7 only by a level peak (soft whoosh / swell?); 13 without a hit: 0:24.53, 1:53.27, 3:29.00, 5:04.20, 7:12.97, 7:13.20.

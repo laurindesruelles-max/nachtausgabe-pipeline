@@ -1,0 +1,2045 @@
+[
+ {
+  "satz": "Oregon, Illinois. Ein Städtchen mit 3800 Einwohnern, Maisfelder, eine Hauptstraße. Und eine kleine Pizzeria.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Oregon, Illinois · 3.800 Einwohner – Zeile 1: Oregon, Illinois. Ein Städtchen mit dreitausendachthundert E",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 1) – Zeile 1: Oregon, Illinois. Ein Städtchen mit dreitausendachthundert E",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Warum interessiert sich das FBI ausgerechnet für diese Pizzeria?",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 2) – Zeile 2: Warum interessiert sich das FBI ausgerechnet für diese Pizze",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fbi",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 2: Warum interessiert sich das FBI ausgerechnet für diese Pizze",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Der Besitzer ist der Neffe eines Mannes, der einst an der Spitze der sizilianischen Mafia stand.",
+  "sek": 3.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 3) – Zeile 3: Der Besitzer ist der Neffe eines Mannes, der einst an der Sp",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 3: Der Besitzer ist der Neffe eines Mannes, der einst an der Sp",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Am Telefon reden die Männer über Käse und über Tomaten. Doch das FBI hört mit. Und es weiß, was wirklich gemeint ist: Heroin.",
+  "sek": 3.5,
+  "zeigt": "Schlagzeile knallt: KÄSE  =  HEROIN – Zeile 4: Am Telefon reden die Männer über Käse und über Tomaten. Doch",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 4) – Zeile 4: Am Telefon reden die Männer über Käse und über Tomaten. Doch",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 4: Am Telefon reden die Männer über Käse und über Tomaten. Doch",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Hinter Pizzerien von New York bis Wisconsin verbirgt sich ein Drogenring, der laut FBI Heroin für mehr als 1,5 Milliarden Dollar nach Amerika bringt.",
+  "sek": 3.7,
+  "zeigt": "Erzählkästchen: New York · Illinois · Wisconsin – Zeile 5: Hinter Pizzerien von New York bis Wisconsin verbirgt sich ei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.7,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 5) – Zeile 5: Hinter Pizzerien von New York bis Wisconsin verbirgt sich ei",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.7,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 5) – Zeile 5: Hinter Pizzerien von New York bis Wisconsin verbirgt sich ei",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Am Ende steht einer der längsten Prozesse der amerikanischen Geschichte. Ein Angeklagter wird tot aufgefunden. Ein anderer wird auf offener Straße niedergeschossen.",
+  "sek": 3.4,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 6) – Zeile 6: Am Ende steht einer der längsten Prozesse der amerikanischen",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 6) – Zeile 6: Am Ende steht einer der längsten Prozesse der amerikanischen",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 6: Am Ende steht einer der längsten Prozesse der amerikanischen",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wie kam das Heroin aus Sizilien in die Pizzaküchen? Und wer zog auf zwei Kontinenten die Fäden?",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 7) – Zeile 7: Wie kam das Heroin aus Sizilien in die Pizzaküchen? Und wer ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 7: Wie kam das Heroin aus Sizilien in die Pizzaküchen? Und wer ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Heute Nacht erfährst du, wie der Ring funktionierte, wie das FBI ihn knackte und wie der Boss am Ende in Madrid in die Falle ging. Das ist die Geschichte der heutigen Nachtausgabe.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Madrid · April 1984 – Zeile 8: Heute Nacht erfährst du, wie der Ring funktionierte, wie das",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 8) – Zeile 8: Heute Nacht erfährst du, wie der Ring funktionierte, wie das",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 8) – Zeile 8: Heute Nacht erfährst du, wie der Ring funktionierte, wie das",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Licht im Panel flackert – Zeile 8: Heute Nacht erfährst du, wie der Ring funktionierte, wie das",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Um diese Geschichte zu verstehen, müssen wir nach Sizilien. In das Dorf Cinisi bei Palermo.",
+  "sek": 3.4,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER ONKEL AUS CINISI – Zeile 9: Um diese Geschichte zu verstehen, müssen wir nach Sizilien. ",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: SIZILIEN – Zeile 9: Um diese Geschichte zu verstehen, müssen wir nach Sizilien. ",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 9: Um diese Geschichte zu verstehen, müssen wir nach Sizilien. ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Hier herrscht ab 1963 Gaetano Badalamenti. Man nennt ihn den Onkel.",
+  "sek": 2.8,
+  "zeigt": "Zeitsprung-Uhr: 1963 – Zeile 10: Hier herrscht ab neunzehnhundertdreiundsechzig Gaetano Badal",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Fahndungsplakat: GAETANO BADALAMENTI – Zeile 10: Hier herrscht ab neunzehnhundertdreiundsechzig Gaetano Badal",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "In den Siebzigerjahren steigt er bis an die Spitze der Kommission auf, dem obersten Gremium der sizilianischen Mafia.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: DIE KOMMISSION DAS OBERSTE GREMIUM DER MAFIA – Zeile 11: In den Siebzigerjahren steigt er bis an die Spitze der Kommi",
+  "animation": "GESUCHT-Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 11: In den Siebzigerjahren steigt er bis an die Spitze der Kommi",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 11: In den Siebzigerjahren steigt er bis an die Spitze der Kommi",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Doch 1978 verliert er einen Machtkampf. Die Kommission wirft ihn hinaus.",
+  "sek": 2.8,
+  "zeigt": "Schlagzeile knallt: VERSTOSSEN – Zeile 12: Doch neunzehnhundertachtundsiebzig verliert er einen Machtka",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 12) – Zeile 12: Doch neunzehnhundertachtundsiebzig verliert er einen Machtka",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Eines aber kann ihm niemand nehmen: seine Verbindungen nach Amerika.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Sizilien → Amerika – Zeile 13: Eines aber kann ihm niemand nehmen: seine Verbindungen nach ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:amerika",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 13) – Zeile 13: Eines aber kann ihm niemand nehmen: seine Verbindungen nach ",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "In New York gehören junge Männer aus Sizilien zur Bonanno-Familie. Die anderen Gangster nennen sie abschätzig die Zips.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Brooklyn · die „Zips“ – Zeile 14: In New York gehören junge Männer aus Sizilien zur Bonanno-Fa",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 14) – Zeile 14: In New York gehören junge Männer aus Sizilien zur Bonanno-Fa",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 14) – Zeile 14: In New York gehören junge Männer aus Sizilien zur Bonanno-Fa",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Laut FBI gehört dazu Salvatore Catalano. Er betreibt eine Bäckerei in Queens. Die Presse nennt ihn später nur den Bäcker.",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: Queens · eine Bäckerei – Zeile 15: Laut FBI gehört dazu Salvatore Catalano. Er betreibt eine Bä",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Fahndungsplakat: SALVATORE CATALANO – Zeile 15: Laut FBI gehört dazu Salvatore Catalano. Er betreibt eine Bä",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 15) – Zeile 15: Laut FBI gehört dazu Salvatore Catalano. Er betreibt eine Bä",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und in Illinois führt Badalamentis Neffe Pietro Alfano jene kleine Pizzeria in Oregon.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Oregon, Illinois – Zeile 16: Und in Illinois führt Badalamentis Neffe Pietro Alfano jene ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:fbi",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Fahndungsplakat: PIETRO ALFANO – Zeile 16: Und in Illinois führt Badalamentis Neffe Pietro Alfano jene ",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Juli 1979, Brooklyn. Im Garten eines italienischen Restaurants sitzt Carmine Galante beim Essen, der Boss der Bonanno-Familie.",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 1979 – Zeile 17: Juli neunzehnhundertneunundsiebzig, Brooklyn. Im Garten eine",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Brooklyn · Juli 1979 – Zeile 17: Juli neunzehnhundertneunundsiebzig, Brooklyn. Im Garten eine",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Plötzlich tauchen fünf maskierte Männer auf. Danach steckt die Zigarre noch immer zwischen seinen Zähnen.",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 18) – Zeile 18: Plötzlich tauchen fünf maskierte Männer auf. Danach steckt d",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 18) – Zeile 18: Plötzlich tauchen fünf maskierte Männer auf. Danach steckt d",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Laut Zeitungsberichten fürchteten andere Bosse Galantes junge Sizilianer und seinen Drang ins Heroingeschäft.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 19) – Zeile 19: Laut Zeitungsberichten fürchteten andere Bosse Galantes jung",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 19: Laut Zeitungsberichten fürchteten andere Bosse Galantes jung",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und das Geschäft funktioniert wie eine Fabrik über drei Länder.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Türkei · Sizilien · USA – Zeile 20: Und das Geschäft funktioniert wie eine Fabrik über drei Länd",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:menge",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 20) – Zeile 20: Und das Geschäft funktioniert wie eine Fabrik über drei Länd",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "In der Türkei wird Morphinbase eingekauft. In geheimen Laboren auf Sizilien wird daraus Heroin.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DIE FABRIK – Zeile 21: In der Türkei wird Morphinbase eingekauft. In geheimen Labor",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wie",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 21: In der Türkei wird Morphinbase eingekauft. In geheimen Labor",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann geht die Ware über den Atlantik. In Amerika verteilt das Netz sie über Pizzerien, von New York bis Illinois und Wisconsin.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: über den Atlantik – Zeile 22: Dann geht die Ware über den Atlantik. In Amerika verteilt da",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:amerika",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 22) – Zeile 22: Dann geht die Ware über den Atlantik. In Amerika verteilt da",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 22) – Zeile 22: Dann geht die Ware über den Atlantik. In Amerika verteilt da",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Pizzerien sind die perfekte Tarnung. Viel Bargeld, viele Lieferungen, viele Telefonate.",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 23) – Zeile 23: Pizzerien sind die perfekte Tarnung. Viel Bargeld, viele Lie",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:geld",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 23: Pizzerien sind die perfekte Tarnung. Viel Bargeld, viele Lie",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Zwischen 1975 und 1984 bringt der Ring laut FBI Heroin für rund 1,6 Milliarden Dollar ins Land.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: 1975 – 1984 · SCHÄTZUNG FBI HEROIN FÜR DEN US-MARKT – Zeile 24: Zwischen neunzehnhundertfünfundsiebzig und neunzehnhundertvi",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:menge",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 24: Zwischen neunzehnhundertfünfundsiebzig und neunzehnhundertvi",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 24: Zwischen neunzehnhundertfünfundsiebzig und neunzehnhundertvi",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Doch je größer das Geschäft, desto größer wird ein Problem. Wohin mit dem ganzen Bargeld?",
+  "sek": 3.6,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 25) – Zeile 25: Doch je größer das Geschäft, desto größer wird ein Problem. ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 25: Doch je größer das Geschäft, desto größer wird ein Problem. ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Heroin wird bar bezahlt, in kleinen Scheinen. Kuriere packen die Berge davon in Hartschalenkoffer.",
+  "sek": 3.3,
+  "zeigt": "Extrablatt aus der Druckerpresse: DAS GELD IM KOFFER – Zeile 26: Heroin wird bar bezahlt, in kleinen Scheinen. Kuriere packen",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Erzählkästchen: Kleine Scheine · Hartschalenkoffer – Zeile 26: Heroin wird bar bezahlt, in kleinen Scheinen. Kuriere packen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 26) – Zeile 26: Heroin wird bar bezahlt, in kleinen Scheinen. Kuriere packen",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Am Flughafen nimmt ein Stationsleiter einer Schweizer Fluggesellschaft die Koffer entgegen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Flughafen · nachts – Zeile 27: Am Flughafen nimmt ein Stationsleiter einer Schweizer Flugge",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 27) – Zeile 27: Am Flughafen nimmt ein Stationsleiter einer Schweizer Flugge",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Andere Millionen wandern über Konten bei großen Maklerhäusern an der Wall Street.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Wall Street · Maklerkonten – Zeile 28: Andere Millionen wandern über Konten bei großen Maklerhäuser",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 28) – Zeile 28: Andere Millionen wandern über Konten bei großen Maklerhäuser",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Allein zwischen Juli und Dezember 1980 verlässt so rund 1 Tonne Bargeld die Vereinigten Staaten.",
+  "sek": 3.6,
+  "zeigt": "2D-Grafik im Panel: JULI – DEZEMBER 1980 BARGELD VERLÄSST DIE USA – Zeile 29: Allein zwischen Juli und Dezember neunzehnhundertachtzig ver",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 29: Allein zwischen Juli und Dezember neunzehnhundertachtzig ver",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Insgesamt schleust das Netz mehr als 60 Millionen Dollar in die Schweiz, nach Italien und in die Türkei.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Schweiz · Italien · Türkei: über 60 Mio. $ – Zeile 30: Insgesamt schleust das Netz mehr als sechzig Millionen Dolla",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:akte",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 30) – Zeile 30: Insgesamt schleust das Netz mehr als sechzig Millionen Dolla",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 30) – Zeile 30: Insgesamt schleust das Netz mehr als sechzig Millionen Dolla",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Mit dem Geld wird neue Morphinbase gekauft. Für 17,5 Millionen Dollar fast 1800 Kilogramm.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DER KREISLAUF – Zeile 31: Mit dem Geld wird neue Morphinbase gekauft. Für siebzehneinh",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:geld",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 31: Mit dem Geld wird neue Morphinbase gekauft. Für siebzehneinh",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Doch 1980 öffnet das FBI eine Akte. Über einen Bäcker aus Queens.",
+  "sek": 3.0,
+  "zeigt": "Zeitsprung-Uhr: 1980 – Zeile 32: Doch neunzehnhundertachtzig öffnet das FBI eine Akte. Über e",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: FBI · 1980 – Zeile 32: Doch neunzehnhundertachtzig öffnet das FBI eine Akte. Über e",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Zwei Jahre später darf das FBI auch gegen Drogenhändler ermitteln. Die Pizza Connection wird sein erster großer internationaler Fall gegen ein kriminelles Netzwerk.",
+  "sek": 3.5,
+  "zeigt": "Erzählkästchen: 1982 · FBI darf gegen Drogenhändler ermitteln – Zeile 33: Zwei Jahre später darf das FBI auch gegen Drogenhändler ermi",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 33) – Zeile 33: Zwei Jahre später darf das FBI auch gegen Drogenhändler ermi",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 33) – Zeile 33: Zwei Jahre später darf das FBI auch gegen Drogenhändler ermi",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Agenten beziehen einen Dachboden, von dem aus sie Catalanos Bäckerei beobachten. Stunde um Stunde.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: ein Dachboden in Queens – Zeile 34: Agenten beziehen einen Dachboden, von dem aus sie Catalanos ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 34) – Zeile 34: Agenten beziehen einen Dachboden, von dem aus sie Catalanos ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Gegen die Langeweile lesen sie alte Moderationskarten einer Fernsehshow, die jemand an die Dachbalken getackert hat.",
+  "sek": 3.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 35) – Zeile 35: Gegen die Langeweile lesen sie alte Moderationskarten einer ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 35: Gegen die Langeweile lesen sie alte Moderationskarten einer ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Doch beobachten allein reicht nicht. Die Agenten müssen hören, was die Männer sagen.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 36) – Zeile 36: Doch beobachten allein reicht nicht. Die Agenten müssen höre",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:hoeren",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 36: Doch beobachten allein reicht nicht. Die Agenten müssen höre",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Am Ende sind es 93 Abhöraktionen, jede von einem Richter genehmigt.",
+  "sek": 2.9,
+  "zeigt": "Extrablatt aus der Druckerpresse: KÄSE UND TOMATEN – Zeile 37: Am Ende sind es dreiundneunzig Abhöraktionen, jede von einem",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:code",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 2.9,
+  "zeigt": "2D-Grafik im Panel: DIE LAUSCHER ABHÖRAKTIONEN · JEDE RICHTERLICH GENEHMIGT – Zeile 37: Am Ende sind es dreiundneunzig Abhöraktionen, jede von einem",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 2.9,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 37: Am Ende sind es dreiundneunzig Abhöraktionen, jede von einem",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Die Männer telefonieren meist von Münztelefonen aus. Und sie sprechen sizilianischen Dialekt, das FBI braucht Übersetzer.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Münztelefone · sizilianischer Dialekt – Zeile 38: Die Männer telefonieren meist von Münztelefonen aus. Und sie",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 38) – Zeile 38: Die Männer telefonieren meist von Münztelefonen aus. Und sie",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Und selbst dann klingt alles harmlos. Es geht um Käse, um Tomaten, um Hemden.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DER CODE Was heißt das wirklich? – Zeile 39: Und selbst dann klingt alles harmlos. Es geht um Käse, um To",
+  "animation": "Abgehörtes Telefonat",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 39: Und selbst dann klingt alles harmlos. Es geht um Käse, um To",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Die Ermittler erkennen: Die Waren sind Codewörter. Gemeint sind Lieferungen von Heroin.",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: CODEWORT FÜR HEROIN – Zeile 40: Die Ermittler erkennen: Die Waren sind Codewörter. Gemeint s",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:code",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 40) – Zeile 40: Die Ermittler erkennen: Die Waren sind Codewörter. Gemeint s",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Eine Spur führt nach Südamerika. Badalamentis Anrufe kommen von Münztelefonen in einem Postamt in Rio de Janeiro.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DIE SPUR – Zeile 41: Eine Spur führt nach Südamerika. Badalamentis Anrufe kommen ",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:hoeren",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 41: Eine Spur führt nach Südamerika. Badalamentis Anrufe kommen ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "7 Außenstellen des FBI arbeiten mit, dazu die Drogenbehörde DEA und Partner in rund 10 Ländern.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: 7 FBI-Außenstellen · rund 10 Länder – Zeile 42: Sieben Außenstellen des FBI arbeiten mit, dazu die Drogenbeh",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 42) – Zeile 42: Sieben Außenstellen des FBI arbeiten mit, dazu die Drogenbeh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "In Italien hat das FBI einen Partner, den es bald bewundert: den Ermittlungsrichter Giovanni Falcone aus Palermo.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Palermo · Giovanni Falcone – Zeile 43: In Italien hat das FBI einen Partner, den es bald bewundert:",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 43) – Zeile 43: In Italien hat das FBI einen Partner, den es bald bewundert:",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Dann, im April 1984, schnappt die Falle zu.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: April 1984 – Zeile 44: Dann, im April neunzehnhundertvierundachtzig, schnappt die F",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:falle",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 44) – Zeile 44: Dann, im April neunzehnhundertvierundachtzig, schnappt die F",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Am 7. April landet Pietro Alfano in Madrid. Die spanische Polizei folgt ihm unauffällig.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: 7. APRIL 1984 – Zeile 45: Am siebten April landet Pietro Alfano in Madrid. Die spanisc",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 45: Am siebten April landet Pietro Alfano in Madrid. Die spanisc",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Am nächsten Tag geht Alfano mit einem älteren Mann durch die Stadt.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Madrid · 8. April 1984 – Zeile 46: Am nächsten Tag geht Alfano mit einem älteren Mann durch die",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 46) – Zeile 46: Am nächsten Tag geht Alfano mit einem älteren Mann durch die",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Der ältere Mann nennt sich Paulo Alves Balboa.",
+  "sek": 2.2,
+  "zeigt": "Sprechblase: ['Paulo Alves Balboa.'] – Zeile 47: Der ältere Mann nennt sich Paulo Alves Balboa.",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 47) – Zeile 47: Der ältere Mann nennt sich Paulo Alves Balboa.",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Doch in Wahrheit ist er Gaetano Badalamenti. Der Onkel ist gefasst.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: – Zeile 48: Doch in Wahrheit ist er Gaetano Badalamenti. Der Onkel ist g",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:falle",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 48: Doch in Wahrheit ist er Gaetano Badalamenti. Der Onkel ist g",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Einen Tag später, am 9. April, schlagen die Ermittler in Amerika zu. Fast 30 Festnahmen in einer einzigen Aktion.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: USA · 9. April 1984 – Zeile 49: Einen Tag später, am neunten April, schlagen die Ermittler i",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:beweis",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: FAST 30 FESTNAHMEN – Zeile 49: Einen Tag später, am neunten April, schlagen die Ermittler i",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 49) – Zeile 49: Einen Tag später, am neunten April, schlagen die Ermittler i",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Doch der schwierigste Teil beginnt erst. Denn nun muss die Anklage das alles vor Geschworenen beweisen.",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 50) – Zeile 50: Doch der schwierigste Teil beginnt erst. Denn nun muss die A",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 50) – Zeile 50: Doch der schwierigste Teil beginnt erst. Denn nun muss die A",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 37
+ },
+ {
+  "satz": "Herbst 1985, Manhattan. Im Bundesgericht beginnt der Prozess gegen 22 Angeklagte.",
+  "sek": 2.9,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER LÄNGSTE PROZESS – Zeile 51: Herbst neunzehnhundertfünfundachtzig, Manhattan. Im Bundesge",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.9,
+  "zeigt": "Zeitsprung-Uhr: 1985 – Zeile 51: Herbst neunzehnhundertfünfundachtzig, Manhattan. Im Bundesge",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.9,
+  "zeigt": "Erzählkästchen: Manhattan · Herbst 1985 – Zeile 51: Herbst neunzehnhundertfünfundachtzig, Manhattan. Im Bundesge",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Einer der Ankläger ist ein junger Staatsanwalt namens Louis Freeh. Sein Chef ist der oberste Bundesstaatsanwalt von Manhattan, Rudolph Giuliani.",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: Ankläger Louis Freeh · Chef Rudolph Giuliani – Zeile 52: Einer der Ankläger ist ein junger Staatsanwalt namens Louis ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 52) – Zeile 52: Einer der Ankläger ist ein junger Staatsanwalt namens Louis ",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 52: Einer der Ankläger ist ein junger Staatsanwalt namens Louis ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Die Namen der Geschworenen bleiben geheim. Zu groß ist die Angst vor Einschüchterung.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: anonyme Geschworene – Zeile 53: Die Namen der Geschworenen bleiben geheim. Zu groß ist die A",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 53) – Zeile 53: Die Namen der Geschworenen bleiben geheim. Zu groß ist die A",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Als Zeuge tritt Tommaso Buscetta auf, ein sizilianischer Mafioso, der das Schweigen gebrochen hat.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Kronzeuge Tommaso Buscetta – Zeile 54: Als Zeuge tritt Tommaso Buscetta auf, ein sizilianischer Maf",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 54) – Zeile 54: Als Zeuge tritt Tommaso Buscetta auf, ein sizilianischer Maf",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Auch der FBI-Agent Joe Pistone sagt aus. Jahrelang hatte er sich als Donnie Brasco in die Bonanno-Familie eingeschlichen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Joe Pistone alias „Donnie Brasco“ – Zeile 55: Auch der FBI-Agent Joe Pistone sagt aus. Jahrelang hatte er ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 55) – Zeile 55: Auch der FBI-Agent Joe Pistone sagt aus. Jahrelang hatte er ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 55: Auch der FBI-Agent Joe Pistone sagt aus. Jahrelang hatte er ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Die abgehörten Gespräche lesen im Gerichtssaal arbeitslose Schauspieler vor.",
+  "sek": 2.4,
+  "zeigt": "Sprechblase: ['Abhörprotokoll,', 'vorgelesen im Saal'] – Zeile 56: Die abgehörten Gespräche lesen im Gerichtssaal arbeitslose S",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 56) – Zeile 56: Die abgehörten Gespräche lesen im Gerichtssaal arbeitslose S",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Die Anklage ruft rund 300 Zeugen auf. Dazu kommen Tausende Dokumente und unzählige abgehörte Gespräche.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: rund 300 Zeugen der Anklage – Zeile 57: Die Anklage ruft rund dreihundert Zeugen auf. Dazu kommen Ta",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 57) – Zeile 57: Die Anklage ruft rund dreihundert Zeugen auf. Dazu kommen Ta",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Im Dezember 1986 wird der Angeklagte Gaetano Mazzara tot in Brooklyn gefunden. Er war gegen Kaution frei.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Brooklyn · Dezember 1986 – Zeile 58: Im Dezember neunzehnhundertsechsundachtzig wird der Angeklag",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Schlagzeile knallt: ANGEKLAGTER TOT AUFGEFUNDEN – Zeile 58: Im Dezember neunzehnhundertsechsundachtzig wird der Angeklag",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Im Februar 1987 wird Pietro Alfano nach einem Verhandlungstag auf offener Straße angeschossen. Er bleibt gelähmt.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Greenwich Village · Februar 1987 – Zeile 59: Im Februar neunzehnhundertsiebenundachtzig wird Pietro Alfan",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 59) – Zeile 59: Im Februar neunzehnhundertsiebenundachtzig wird Pietro Alfan",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Am 2. März 1987, nach fast anderthalb Jahren, sprechen die Geschworenen ihr Urteil.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: 2. März 1987 – Zeile 60: Am zweiten März neunzehnhundertsiebenundachtzig, nach fast a",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:urteil",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 60) – Zeile 60: Am zweiten März neunzehnhundertsiebenundachtzig, nach fast a",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Fast alle verbliebenen Angeklagten werden schuldig gesprochen. Freigesprochen wird nur Badalamentis Sohn Vito.",
+  "sek": 3.2,
+  "zeigt": "Schlagzeile knallt: SCHULDIG – Zeile 61: Fast alle verbliebenen Angeklagten werden schuldig gesproche",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:beweis",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 61) – Zeile 61: Fast alle verbliebenen Angeklagten werden schuldig gesproche",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Im Juni folgt das Strafmaß. Gaetano Badalamenti: 45 Jahre Haft. Salvatore Catalano: ebenfalls 45 Jahre.",
+  "sek": 3.6,
+  "zeigt": "2D-Grafik im Panel: 22. JUNI 1987 – Zeile 62: Im Juni folgt das Strafmaß. Gaetano Badalamenti: fünfundvier",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:akte",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 62: Im Juni folgt das Strafmaß. Gaetano Badalamenti: fünfundvier",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Giuliani spricht von einem gewaltigen Sieg.",
+  "sek": 3.5,
+  "zeigt": "Sprechblase: ['Ein gewaltiger Sieg.'] – Zeile 63: Giuliani spricht von einem gewaltigen Sieg.",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:urteil",
+  "kapitel": 51
+ },
+ {
+  "satz": "Und Italien? In Palermo läuft da bereits der Maxi-Prozess gegen 474 Angeklagte, vorbereitet von Giovanni Falcone.",
+  "sek": 3.8,
+  "zeigt": "2D-Grafik im Panel: PALERMO · MAXI-PROZESS ANGEKLAGTE – Zeile 64: Und Italien? In Palermo läuft da bereits der Maxi-Prozess ge",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:italien",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 64: Und Italien? In Palermo läuft da bereits der Maxi-Prozess ge",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Falcone bezahlt seinen Kampf mit dem Leben. 1992 stirbt er bei einem Bombenanschlag.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Palermo · 23. Mai 1992 – Zeile 65: Falcone bezahlt seinen Kampf mit dem Leben. Neunzehnhundertz",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 65) – Zeile 65: Falcone bezahlt seinen Kampf mit dem Leben. Neunzehnhundertz",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Gaetano Badalamenti stirbt 2004 in einem amerikanischen Gefängniskrankenhaus, mit 80 Jahren.",
+  "sek": 2.8,
+  "zeigt": "Zeitsprung-Uhr: 2004 – Zeile 66: Gaetano Badalamenti stirbt zweitausendvier in einem amerikan",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:italien",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 66) – Zeile 66: Gaetano Badalamenti stirbt zweitausendvier in einem amerikan",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Zwei Jahre zuvor hatte ihn ein Gericht in Italien in Abwesenheit verurteilt: für den Mord an Peppino Impastato, einem jungen Radiomacher aus Cinisi, der ihn öffentlich verspottet hatte.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Peppino Impastato · ermordet 1978 – Zeile 67: Zwei Jahre zuvor hatte ihn ein Gericht in Italien in Abwesen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 67) – Zeile 67: Zwei Jahre zuvor hatte ihn ein Gericht in Italien in Abwesen",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 67: Zwei Jahre zuvor hatte ihn ein Gericht in Italien in Abwesen",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Licht im Panel flackert – Zeile 67: Zwei Jahre zuvor hatte ihn ein Gericht in Italien in Abwesen",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Am Ende bleibt das Bild einer kleinen Pizzeria in Illinois. Ein harmloser Ort, über den ein weltweites Heroingeschäft lief.",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 68) – Zeile 68: Am Ende bleibt das Bild einer kleinen Pizzeria in Illinois. ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 68) – Zeile 68: Am Ende bleibt das Bild einer kleinen Pizzeria in Illinois. ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 68: Am Ende bleibt das Bild einer kleinen Pizzeria in Illinois. ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Welche Tarnung findest du raffinierter: die Pizzeria oder die Codewörter am Telefon? Schreib es in die Kommentare.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DIE TARNUNG – Zeile 69: Welche Tarnung findest du raffinierter: die Pizzeria oder di",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:tarnung",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 69: Welche Tarnung findest du raffinierter: die Pizzeria oder di",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Abonnieren · Glocke aktivieren – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 51
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 70) – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 51
+ }
+]

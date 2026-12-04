@@ -51,6 +51,7 @@
 | 002 | 21.11.2026 | Der perfekte Raub, der zur tödlichen Falle wurde (Lufthansa-Raub 1978) | 8:56 | ~100 (Bilder 0,75 statt 0,25!) |
 | 003 | 27.11.2026 | Vier Minuten, 113 Millionen: Der Coup im Grünen Gewölbe (Upload So 29.11., 20:00) | 9:58 | ~100 (64 Bilder à 0,75 + 76 Sprachzeilen) |
 | 004 | 01.12.2026 | Er sprang mit 200.000 Dollar aus einem Flugzeug – und verschwand für immer (D. B. Cooper, Upload Do 03.12., 20:00) | 9:39 | 138 (61 Bilder à 0,75 ≈ 46 + 80 Sprachzeilen ≈ 92) |
+| 005 | 04.12.2026 | Die Mafia versteckte Heroin in Pizzerien – und das FBI hörte mit (Pizza Connection, Upload So 06.12., 20:00) | 10:15 | 90 (59 Bilder à 0,75 ≈ 44 + 75 Sprachzeilen ≈ 46) |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -118,3 +119,13 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - Higgsfield NSFW: Koffer mit „dynamite/red sticks“ und „baumelnde Schuhe über dem Wald“ wurden blockiert → „tangle of wires, battery, red tubes“, „skydiver … adventurous mood“.
 - Faktencheck vor dem Einsprechen: 0 MUSS, 6 Präzisierungen (Vorhang statt Tür, Familie machte Rast/Lagerfeuer statt Picknick, „mehr als ein Dutzend“ Nachahmer, Kontrollen als Folge der ganzen Entführungswelle, Cooper-Klappe erst nach Nachahmern vorgeschrieben).
 - 12 Motion-Clips statt Panels sparen 9 Bilder; Kosten trotzdem 138 Credits – die Stimme (Eleven v4, ≈ 1,15 pro Zeile) ist inzwischen der größte Posten, nicht die Bilder. Für 40–50 Credits weiter Laurins Entscheidung nötig (billigeres Bildmodell oder ~30 Panels + mehr Motion).
+
+## Erkenntnisse aus 005 (04.12.2026)
+- **Länge:** 70 Zeilen / 1.060 Wörter / 8:19 Sprechzeit ergaben 10:15 (Overhead je Zeile ≈ 1,4 s + Kapitel + Titel ≈ 2 Min.). Für 9:30 höchstens ≈ 950 Wörter planen.
+- **Stimme per Higgsfield:** `elevenlabs_v4` will jetzt `dialogue: [{text, voice_type, voice_id}]` **und** `prompt` (sonst 422). Kosten diesmal ≈ 0,6 pro Zeile – 90 Credits gesamt.
+- Sterling/ASR: „die Pizza Connection“ → „Ibiza Connection“ (→ „der Fall Pizza Connection“), „Giuliani“ am Satzanfang → „Juliane“ (→ „Rudolph Giuliani …“), „Codewörter“ → „Kotwörter“ (→ „geheime Sprache“), „sizilianischen Dialekt“ verschliffen (→ „im Dialekt Siziliens“). „Cinisi“ spricht er korrekt italienisch („Tschinisi“).
+- **earshot „final moment“ major:** Musik-Ausblendung am Ende lag 3,6 LU unter dem Körper → `cinematic-boom-01` als letzter Treffer ≈ 2 s vor Schluss + `END_FADE=0.3` → +1,5 LU, launch-grade. render.py hat dafür neue Regler `END_FADE`, `CLOCK_GAIN`, `SHATTER_GAIN`.
+- Gemini (Vorschau 0–2 Min.) 6/10: Uhr-Ticken der Zeitsprung-Uhr zu laut, Zersplittern klingt nach Library → Gains auf 0,6. Für die nächsten Videos: Zersplittern-Sound per Casting ersetzen.
+- Neuer Sound `phone-ring-01` (mechanische Doppelglocke) im Gemini-Casting PREMIUM; Freesound-Treffer „old phone“ CHEAP.
+- Gemini 3-flash-preview lieferte mehrmals 503 → Rückfall auf gemini-3.5-flash funktionierte.
+- Faktencheck: Zeugen-/Beweisstück-Zahlen aus Sekundärquellen unbelegt → nur FBI-Grapevine-Werte („rund 300 Zeugen“). Lebende Personen (Catalano) nur mit Urteil 1987 und „laut FBI“.

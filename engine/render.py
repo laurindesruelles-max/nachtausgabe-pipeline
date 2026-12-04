@@ -223,7 +223,7 @@ def main(out_mp4, stills=None):
             if e["type"] == "flashlight":
                 _add("lighter-flick-01", e["t0"], 0.22); _add("scroll-unroll-01", e["t0"] + e.get("dur", 3.0), 0.2)
             elif e["type"] == "shatter":
-                _add("glass-clink-01", e["t0"] + 0.05, 0.14); _add("glass_shatter_01", e["t0"] + 0.6, 0.28)
+                _add("glass-clink-01", e["t0"] + 0.05, 0.14 * float(os.environ.get("SHATTER_GAIN", "1"))); _add("glass_shatter_01", e["t0"] + 0.6, 0.28 * float(os.environ.get("SHATTER_GAIN", "1")))
         if i + 1 < len(shots):
             if page_of(s["k"]) != page_of(shots[i + 1]["k"]): _add("paper-fabric-card-flip-06", s["end"] + 0.15, 0.55)
             elif os.environ.get("PANEL_WHOOSH") == "1": _add("short-video-whoosh-01", s["end"] + 0.05, 0.12)
@@ -238,7 +238,7 @@ def main(out_mp4, stills=None):
         elif o.kind == "wanted":
             _add("paper-fabric-card-flip-06", o.t0, 0.3); _add("reveal-impact-01", o.t0 + 0.05, 0.25)
         elif o.kind == "clock":
-            _add("clock_tick", o.t0 + 0.2, 0.12, fade_out=0.4, max_len=min(o.t1 - o.t0, 4.0))
+            _add("clock_tick", o.t0 + 0.2, 0.12 * float(os.environ.get("CLOCK_GAIN", "1")), fade_out=0.4, max_len=min(o.t1 - o.t0, 4.0))
         elif o.kind == "extrablatt":
             _add("machine_engine", o.t0, 0.12, fade_in=0.2, fade_out=0.6, max_len=2.6); _add("short-video-whoosh-01", o.t0 + 0.15, 0.12)
             _add("paper-fabric-card-flip-06", o.t0 + 1.25, 0.22); _add("cinematic-boom-01", o.t0 + 1.3, 0.15)
@@ -297,7 +297,7 @@ def main(out_mp4, stills=None):
             m = out
         m = m[:need].copy()
         rms = np.sqrt(np.mean(m ** 2)); m *= 0.045 / max(rms, 1e-6)   # jede Spur gleich laut
-        fi = int((1.0 if tr == 1 else XF) * SR); fo = int((2.0 if t1 >= T_END else XF) * SR)
+        fi = int((1.0 if tr == 1 else XF) * SR); fo = int((float(os.environ.get("END_FADE", "2.0")) if t1 >= T_END else XF) * SR)
         m[:fi] *= np.linspace(0, 1, fi)[:, None]; m[-fo:] *= np.linspace(1, 0, fo)[:, None]
         mix_into(music, m, st, 1.0)
     # Musik-Leveler: leise Stellen in den Stücken anheben, damit nichts abbricht

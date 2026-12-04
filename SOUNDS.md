@@ -43,3 +43,4 @@ Gesäubert: Hochpass 60 Hz, Anfangsstille entfernt, −20 LUFS. Nur passend zum 
 | machine_engine | Extrablatt (Druckmaschine, leise) | sound-bibliothek (goldsmith: mechanical-engine-39) | CC0 |
 | newspaper-slap-01 | Schlagzeile knallt – **Standard, von Laurin freigegeben 29.11.2026** (Gemini-Casting 27.11.2026: PREMIUM, ersetzt impact-slam-35 = CHEAP) | Freesound 67034 „Newspaper_1.wav“, waterboy920 | CC0 |
 | book-drop-08 | trockener Treffer (Gemini-Casting 27.11.2026: PREMIUM) | Freesound 484904 „Book Drop - 8“, SpaceJoe | CC0 |
+| phone-ring-01 | Telefon/Münztelefon klingelt (mechanische Doppelglocke) – Gemini-Casting 04.12.2026: **PREMIUM** (old_phone_01 = CHEAP, 1970_telephone_ring_4 = OK) | sound-bibliothek phone_ring (goldsmith: office-ringtone-01) | CC0 |
