@@ -26,6 +26,7 @@
 
 ## Video
 - **Immer über 8 Minuten** (Ziel 8:15–9:30). Kapitel mit Kapitelkarten, Einstieg mit Titeltafel.
+- **Skript-Länge (Laurin 07.12.2026):** höchstens **ca. 950 Wörter** Sprechtext (bei 60–70 Zeilen). Die Engine braucht je Zeile ≈ 1,4 s Pause plus ≈ 2 Min. für Titel/Kapitel – 1.060 Wörter ergaben 10:15 (005). Wörter vor dem Einsprechen zählen; unter ≈ 820 Wörtern droht < 8:00.
 - Ein Satz = ein Panel, nie ein Bild doppelt. Sichtbare Bewegung in jedem Panel (Effekte), 6–10 Datengrafiken, Stempel bei Enthüllungen, Atempausen vor Enthüllungen.
 - Ende: konkrete Kommentar-Frage + „Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.“
 - Thumbnail: **ein** großes Motiv + **2 Zeilen** Text, dunkel/dramatisch, Thema als Text, nie Logos. Titel neugierig statt beschreibend.
