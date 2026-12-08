@@ -3,4 +3,3 @@
 Oberster Eintrag = nächstes Video. Nach der Produktion den Eintrag entfernen.
 Ist die Liste leer: selbst einen starken Fall aus aller Welt wählen (nicht schon in `videos/`), Mischung aus Mafia, Coups, Betrug, Mord, Ungelöstem.
 
-- Frank Abagnale – der berühmteste Hochstapler, dessen Geschichte selbst erfunden war

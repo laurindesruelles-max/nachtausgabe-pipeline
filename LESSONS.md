@@ -53,6 +53,7 @@
 | 003 | 27.11.2026 | Vier Minuten, 113 Millionen: Der Coup im Grünen Gewölbe (Upload So 29.11., 20:00) | 9:58 | ~100 (64 Bilder à 0,75 + 76 Sprachzeilen) |
 | 004 | 01.12.2026 | Er sprang mit 200.000 Dollar aus einem Flugzeug – und verschwand für immer (D. B. Cooper, Upload Do 03.12., 20:00) | 9:39 | 138 (61 Bilder à 0,75 ≈ 46 + 80 Sprachzeilen ≈ 92) |
 | 005 | 04.12.2026 | Die Mafia versteckte Heroin in Pizzerien – und das FBI hörte mit (Pizza Connection, Upload So 06.12., 20:00) | 10:15 | 90 (59 Bilder à 0,75 ≈ 44 + 75 Sprachzeilen ≈ 46) |
+| 006 | 08.12.2026 | Der berühmteste Hochstapler der Welt – und seine größte Lüge war sein Leben (Frank Abagnale, Upload Do 10.12., 20:00) | 8:59 | 127 (59 Bilder à 0,75 ≈ 44 + 67 Sprachzeilen ≈ 83) |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -130,3 +131,11 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - Neuer Sound `phone-ring-01` (mechanische Doppelglocke) im Gemini-Casting PREMIUM; Freesound-Treffer „old phone“ CHEAP.
 - Gemini 3-flash-preview lieferte mehrmals 503 → Rückfall auf gemini-3.5-flash funktionierte.
 - Faktencheck: Zeugen-/Beweisstück-Zahlen aus Sekundärquellen unbelegt → nur FBI-Grapevine-Werte („rund 300 Zeugen“). Lebende Personen (Catalano) nur mit Urteil 1987 und „laut FBI“.
+
+## Erkenntnisse aus 006 (08.12.2026)
+- **Länge passt:** 67 Zeilen / 981 Wörter (viele lange Zahlwörter) / 7:09 Sprechzeit → 8:59. Die 950-Wörter-Regel trifft; Sprechzeit nach dem Einsprechen messen (≈ Gesamt − 1:50).
+- **earshot:** HF-Download über Xet scheiterte (CAS-Fehler) → `HF_HUB_DISABLE_XET=1` vor `earshot critique`. Ergebnis 0 major, aber nur „close“ (Sub/Präsenz/Luft etwas niedrig).
+- **Gemini halluziniert Sounds:** meldete einen „Babyschrei“, den es nicht gab. Fundstellen immer mit einem 20-s-Ausschnitt gegenprüfen.
+- Sterling spricht „Abagnale“ sauber (ASR „Abagnal“), „Javier Leiva“ ok. Keine neuen Problemwörter.
+- Bild: GPT Image zeichnete einen männlichen Journalisten als Frau → Geschlecht im Prompt immer ausdrücklich nennen.
+- Kosten 127 Credits: Stimme ≈ 1,2 Credits pro Zeile ist der größte Posten. Für 40–50 Credits müsste Laurin entscheiden (billigere Stimme/Turbo, weniger Zeilen oder billigeres Bildmodell).

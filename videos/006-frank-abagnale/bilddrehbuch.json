@@ -1,0 +1,1880 @@
+[
+ {
+  "satz": "Ein junger Mann in Pilotenuniform schreitet durch eine Flughafenhalle, an jedem Arm eine Stewardess.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Frank Abagnale · der Pilot? – Zeile 1: Ein junger Mann in Pilotenuniform schreitet durch eine Flugh",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 1) – Zeile 1: Ein junger Mann in Pilotenuniform schreitet durch eine Flugh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Sein Name ist Frank Abagnale. Und angeblich ist er erst 16 Jahre alt.",
+  "sek": 3.2,
+  "zeigt": "Fahndungsplakat: FRANK ABAGNALE – Zeile 2: Sein Name ist Frank Abagnale. Und angeblich ist er erst sech",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 2) – Zeile 2: Sein Name ist Frank Abagnale. Und angeblich ist er erst sech",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Er will als Pilot um die Welt geflogen sein, als Kinderarzt gearbeitet haben und als Anwalt.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Pilot · Arzt · Anwalt – Zeile 3: Er will als Pilot um die Welt geflogen sein, als Kinderarzt ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 3) – Zeile 3: Er will als Pilot um die Welt geflogen sein, als Kinderarzt ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "2,5 Millionen Dollar soll er mit falschen Schecks erbeutet haben. Hollywood macht daraus einen Welterfolg.",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 4) – Zeile 4: Zweieinhalb Millionen Dollar soll er mit falschen Schecks er",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 4: Zweieinhalb Millionen Dollar soll er mit falschen Schecks er",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Doch dann öffnet ein Autor alte Akten im Staatsarchiv von New York. Und findet eine Häftlingsnummer.",
+  "sek": 3.8,
+  "zeigt": "Schlagzeile knallt: EINE HÄFTLINGSNUMMER – Zeile 5: Doch dann öffnet ein Autor alte Akten im Staatsarchiv von Ne",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wo",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 5) – Zeile 5: Doch dann öffnet ein Autor alte Akten im Staatsarchiv von Ne",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wo war Frank Abagnale wirklich, als er angeblich um die Welt flog? Und warum hat ihm jahrzehntelang kaum jemand widersprochen?",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 6) – Zeile 6: Wo war Frank Abagnale wirklich, als er angeblich um die Welt",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:widerspruch",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 6) – Zeile 6: Wo war Frank Abagnale wirklich, als er angeblich um die Welt",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 6: Wo war Frank Abagnale wirklich, als er angeblich um die Welt",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Heute Nacht erfährst du, was der berühmteste Hochstapler der Welt erzählt, was die Akten zeigen und wer wirklich bezahlt hat.",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, was der berühmteste Hochstapler der",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, was der berühmteste Hochstapler der",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 7: Heute Nacht erfährst du, was der berühmteste Hochstapler der",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Denn vielleicht ist seine größte Täuschung seine eigene Lebensgeschichte. Das ist die Geschichte der heutigen Nachtausgabe.",
+  "sek": 3.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 8) – Zeile 8: Denn vielleicht ist seine größte Täuschung seine eigene Lebe",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 8) – Zeile 8: Denn vielleicht ist seine größte Täuschung seine eigene Lebe",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "New York, die Bronx, im April 1948. Hier kommt Frank Abagnale zur Welt.",
+  "sek": 3.1,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE LEGENDE – Zeile 9: New York, die Bronx, im April neunzehnhundertachtundvierzig.",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "2D-Grafik im Panel: NEW YORK · APRIL 1948 – Zeile 9: New York, die Bronx, im April neunzehnhundertachtundvierzig.",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 9: New York, die Bronx, im April neunzehnhundertachtundvierzig.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Als Teenager erlebt er die Scheidung seiner Eltern. Frank bleibt beim Vater.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Mount Vernon · bei New York – Zeile 10: Als Teenager erlebt er die Scheidung seiner Eltern. Frank bl",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 10) – Zeile 10: Als Teenager erlebt er die Scheidung seiner Eltern. Frank bl",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Sein erster Betrug, so erzählt er es: Er belastet die Tankkarte seines Vaters mit 3400 Dollar.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: laut Abagnale: 3.400 $ – Zeile 11: Sein erster Betrug, so erzählt er es: Er belastet die Tankka",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 11) – Zeile 11: Sein erster Betrug, so erzählt er es: Er belastet die Tankka",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Mit 16, so steht es in seinem Buch, läuft er nach Manhattan davon.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Manhattan · laut seinem Buch – Zeile 12: Mit sechzehn, so steht es in seinem Buch, läuft er nach Manh",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 12) – Zeile 12: Mit sechzehn, so steht es in seinem Buch, läuft er nach Manh",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dort sieht er eine Crew von Piloten über die Straße gehen, und alle Blicke folgen ihnen.",
+  "sek": 3.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 13) – Zeile 13: Dort sieht er eine Crew von Piloten über die Straße gehen, u",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 13) – Zeile 13: Dort sieht er eine Crew von Piloten über die Straße gehen, u",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Er besorgt sich eine Uniform der Fluggesellschaft Pan Am und fliegt als Gast im Cockpit kostenlos um die Welt.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Gast im Cockpit – Zeile 14: Er besorgt sich eine Uniform der Fluggesellschaft Pan Am und",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 14) – Zeile 14: Er besorgt sich eine Uniform der Fluggesellschaft Pan Am und",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 14) – Zeile 14: Er besorgt sich eine Uniform der Fluggesellschaft Pan Am und",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "In jedem Hotel löst er gefälschte Gehaltsschecks ein. Denn wer misstraut schon einem Piloten?",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DIE MASCHE · LAUT BUCH – Zeile 15: In jedem Hotel löst er gefälschte Gehaltsschecks ein. Denn w",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 15: In jedem Hotel löst er gefälschte Gehaltsschecks ein. Denn w",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann wird er Arzt. Fast ein Jahr lang, sagt er, betreut er nachts eine Kinderstation in Georgia.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Georgia · Kinderstation · laut Abagnale – Zeile 16: Dann wird er Arzt. Fast ein Jahr lang, sagt er, betreut er n",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 16) – Zeile 16: Dann wird er Arzt. Fast ein Jahr lang, sagt er, betreut er n",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Danach ist er Jurist, angeblich mit bestandener Anwaltsprüfung in Louisiana.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Louisiana · angeblich Anwalt – Zeile 17: Danach ist er Jurist, angeblich mit bestandener Anwaltsprüfu",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 17) – Zeile 17: Danach ist er Jurist, angeblich mit bestandener Anwaltsprüfu",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und an einer Universität in Utah unterrichtet er angeblich Soziologie.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Utah · angeblich Dozent – Zeile 18: Und an einer Universität in Utah unterrichtet er angeblich S",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 18) – Zeile 18: Und an einer Universität in Utah unterrichtet er angeblich S",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Unterm Strich, so die Legende: 2,5 Millionen Dollar, in 26 Ländern.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: DIE LEGENDE · LAUT BUCH 26 LÄNDER – Zeile 19: Unterm Strich, so die Legende: zweieinhalb Millionen Dollar,",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 19: Unterm Strich, so die Legende: zweieinhalb Millionen Dollar,",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Ihm auf den Fersen: ein hartnäckiger Agent des FBI.",
+  "sek": 2.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 20) – Zeile 20: Ihm auf den Fersen: ein hartnäckiger Agent des FBI.",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 20) – Zeile 20: Ihm auf den Fersen: ein hartnäckiger Agent des FBI.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "In Frankreich wird er schließlich gefasst und später nach Amerika gebracht.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Frankreich · 1969 – Zeile 21: In Frankreich wird er schließlich gefasst und später nach Am",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 21) – Zeile 21: In Frankreich wird er schließlich gefasst und später nach Am",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dort entkommt er, so erzählt er, durch die Toilette eines rollenden Flugzeugs.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: so erzählt er es – Zeile 22: Dort entkommt er, so erzählt er, durch die Toilette eines ro",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 22) – Zeile 22: Dort entkommt er, so erzählt er, durch die Toilette eines ro",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und am Ende holt ihn das FBI aus dem Gefängnis, damit er für die Behörde arbeitet. Ein Schluss wie im Kino.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 23) – Zeile 23: Und am Ende holt ihn das FBI aus dem Gefängnis, damit er für",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 23) – Zeile 23: Und am Ende holt ihn das FBI aus dem Gefängnis, damit er für",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 23: Und am Ende holt ihn das FBI aus dem Gefängnis, damit er für",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Aber was davon lässt sich belegen?",
+  "sek": 3.5,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 24) – Zeile 24: Aber was davon lässt sich belegen?",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:beleg",
+  "kapitel": 9
+ },
+ {
+  "satz": "Für sein Buch von 2020 durchsucht der Autor Alan Logan alte Zeitungen, Gerichtsakten und das Staatsarchiv von New York.",
+  "sek": 4.0,
+  "zeigt": "Extrablatt aus der Druckerpresse: HÄFTLING 25367 – Zeile 25: Für sein Buch von zweitausendzwanzig durchsucht der Autor Al",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 2020 – Zeile 25: Für sein Buch von zweitausendzwanzig durchsucht der Autor Al",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Fahndungsplakat: ALAN LOGAN – Zeile 25: Für sein Buch von zweitausendzwanzig durchsucht der Autor Al",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Neunzehnhundertfünfundsechzig wird Frank als falscher Polizist festgenommen. Wenig später erwischt ihn das FBI mit einem gestohlenen Auto.",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 1965 – Zeile 26: Neunzehnhundertfünfundsechzig wird Frank als falscher Polizi",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: New York · 1965 – Zeile 26: Neunzehnhundertfünfundsechzig wird Frank als falscher Polizi",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Im Juli folgt die nächste Festnahme, wegen gestohlener Schecks. Das Urteil: 3 Jahre Gefängnis.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Juli 1965 · drei Jahre Haft – Zeile 27: Im Juli folgt die nächste Festnahme, wegen gestohlener Schec",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 27) – Zeile 27: Im Juli folgt die nächste Festnahme, wegen gestohlener Schec",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "In den Akten steht er als Häftling Nummer 25367, im Gefängnis Great Meadow im Staat New York.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: – Zeile 28: In den Akten steht er als Häftling Nummer zwei fünf drei sec",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wo",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 28: In den Akten steht er als Häftling Nummer zwei fünf drei sec",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 28: In den Akten steht er als Häftling Nummer zwei fünf drei sec",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Laut Logan bleibt er mit einer Unterbrechung hinter Gittern, bis Heiligabend 1968.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Great Meadow · bis 24.12.1968 – Zeile 29: Laut Logan bleibt er mit einer Unterbrechung hinter Gittern,",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 29) – Zeile 29: Laut Logan bleibt er mit einer Unterbrechung hinter Gittern,",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Genau in den Jahren, in denen er angeblich als Pilot um die Welt fliegt.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: ZWEI VERSIONEN – Zeile 30: Genau in den Jahren, in denen er angeblich als Pilot um die ",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:beleg",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 30: Genau in den Jahren, in denen er angeblich als Pilot um die ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Kein Cockpit, keine Kinderstation. Laut den Akten meist eine Zelle.",
+  "sek": 2.6,
+  "zeigt": "Schlagzeile knallt: ZELLE STATT COCKPIT – Zeile 31: Kein Cockpit, keine Kinderstation. Laut den Akten meist eine",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 31) – Zeile 31: Kein Cockpit, keine Kinderstation. Laut den Akten meist eine",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Wenige Wochen nach der Entlassung lernt er eine junge Stewardess kennen. Er gibt sich als Pilot aus.",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 1969 – Zeile 32: Wenige Wochen nach der Entlassung lernt er eine junge Stewar",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:freiheit",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Anfang 1969 – Zeile 32: Wenige Wochen nach der Entlassung lernt er eine junge Stewar",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Laut Logan folgt er ihr und taucht schließlich vor ihrer Wohnung in New Orleans auf.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: New Orleans – Zeile 33: Laut Logan folgt er ihr und taucht schließlich vor ihrer Woh",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 33) – Zeile 33: Laut Logan folgt er ihr und taucht schließlich vor ihrer Woh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Als sie ihre Eltern in Baton Rouge besucht, fährt er mit. Die Familie nimmt ihn auf und kocht für ihn.",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: Baton Rouge · Louisiana – Zeile 34: Als sie ihre Eltern in Baton Rouge besucht, fährt er mit. Di",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 34) – Zeile 34: Als sie ihre Eltern in Baton Rouge besucht, fährt er mit. Di",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 34) – Zeile 34: Als sie ihre Eltern in Baton Rouge besucht, fährt er mit. Di",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Er bedankt sich mit Blumen. Und bedient sich heimlich am Scheckbuch der Familie.",
+  "sek": 3.2,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 35) – Zeile 35: Er bedankt sich mit Blumen. Und bedient sich heimlich am Sch",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 35: Er bedankt sich mit Blumen. Und bedient sich heimlich am Sch",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Rund 1200 Dollar nimmt er so seinen Gastgebern ab, laut Logan.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: BATON ROUGE · 1969 · LAUT LOGAN VON DER GASTFAMILIE – Zeile 36: Rund zwölfhundert Dollar nimmt er so seinen Gastgebern ab, l",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 36: Rund zwölfhundert Dollar nimmt er so seinen Gastgebern ab, l",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Später betont er, er habe nie Privatleute bestohlen. Nur Hotels, Fluggesellschaften und Banken.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 37) – Zeile 37: Später betont er, er habe nie Privatleute bestohlen. Nur Hot",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 37) – Zeile 37: Später betont er, er habe nie Privatleute bestohlen. Nur Hot",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Am 14. Februar 1969 nimmt ihn die Polizei in Baton Rouge fest.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Baton Rouge · 14. Februar 1969 – Zeile 38: Am vierzehnten Februar neunzehnhundertneunundsechzig nimmt i",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:freiheit",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: FESTNAHME – Zeile 38: Am vierzehnten Februar neunzehnhundertneunundsechzig nimmt i",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Er wird wegen Diebstahl und Fälschung verurteilt. Doch statt Gefängnis gibt es 12 Jahre Bewährung.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Juni 1969 · zwölf Jahre Bewährung – Zeile 39: Er wird wegen Diebstahl und Fälschung verurteilt. Doch statt",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 39) – Zeile 39: Er wird wegen Diebstahl und Fälschung verurteilt. Doch statt",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "Abagnale setzt sich nach Europa ab. Und dort beginnt das einzige Kapitel, das der Legende nahekommt.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Flucht nach Europa – Zeile 40: Abagnale setzt sich nach Europa ab. Und dort beginnt das ein",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:europa",
+  "kapitel": 25
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 40) – Zeile 40: Abagnale setzt sich nach Europa ab. Und dort beginnt das ein",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 25
+ },
+ {
+  "satz": "September 1969, Südfrankreich. In Montpellier klicken die Handschellen.",
+  "sek": 3.7,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE ECHTE JAGD – Zeile 41: September neunzehnhundertneunundsechzig, Südfrankreich. In M",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.7,
+  "zeigt": "2D-Grafik im Panel: SEPTEMBER 1969 – Zeile 41: September neunzehnhundertneunundsechzig, Südfrankreich. In M",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Zuvor hat er in Schweden Familien betrogen. In Frankreich sitzt er rund 3 Monate in Haft.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Perpignan · rund drei Monate Haft – Zeile 42: Zuvor hat er in Schweden Familien betrogen. In Frankreich si",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 42) – Zeile 42: Zuvor hat er in Schweden Familien betrogen. In Frankreich si",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Danach Schweden: 2 Monate Gefängnis in Malmö und 8 Jahre Einreiseverbot.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Malmö · zwei Monate Haft · acht Jahre Einreiseverbot – Zeile 43: Danach Schweden: zwei Monate Gefängnis in Malmö und acht Jah",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:panam",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 43) – Zeile 43: Danach Schweden: zwei Monate Gefängnis in Malmö und acht Jah",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Im Juni 1970 wird er in die Vereinigten Staaten abgeschoben.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Juni 1970 · abgeschoben – Zeile 44: Im Juni neunzehnhundertsiebzig wird er in die Vereinigten St",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:europa",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 44) – Zeile 44: Im Juni neunzehnhundertsiebzig wird er in die Vereinigten St",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Erst jetzt kommt die Uniform von Pan Am ins Spiel. An der Universität von Arizona tritt er als Pilot und als Arzt auf.",
+  "sek": 3.5,
+  "zeigt": "Erzählkästchen: Arizona · 1970 – Zeile 45: Erst jetzt kommt die Uniform von Pan Am ins Spiel. An der Un",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 45) – Zeile 45: Erst jetzt kommt die Uniform von Pan Am ins Spiel. An der Un",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 45) – Zeile 45: Erst jetzt kommt die Uniform von Pan Am ins Spiel. An der Un",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Und er löst gefälschte Gehaltsschecks der Fluggesellschaft ein. 10 Stück, in 5 Bundesstaaten.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: zehn Schecks · fünf Bundesstaaten – Zeile 46: Und er löst gefälschte Gehaltsschecks der Fluggesellschaft e",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 46) – Zeile 46: Und er löst gefälschte Gehaltsschecks der Fluggesellschaft e",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Die Summe, für die er verurteilt wird: weniger als 1500 Dollar. Nicht 2,5 Millionen.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DAS URTEIL · PAN-AM-SCHECKS NICHT 2,5 MILLIONEN – Zeile 47: Die Summe, für die er verurteilt wird: weniger als fünfzehnh",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:panam",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 47: Die Summe, für die er verurteilt wird: weniger als fünfzehnh",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Im November 1970 wird er in Georgia festgenommen.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: Georgia · 2. November 1970 – Zeile 48: Im November neunzehnhundertsiebzig wird er in Georgia festge",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 48) – Zeile 48: Im November neunzehnhundertsiebzig wird er in Georgia festge",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Eine Flucht gibt es wirklich, aus der Untersuchungshaft. 4 Tage später fassen ihn Polizisten in New York.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: vier Tage später: New York – Zeile 49: Eine Flucht gibt es wirklich, aus der Untersuchungshaft. Vie",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 49) – Zeile 49: Eine Flucht gibt es wirklich, aus der Untersuchungshaft. Vie",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Das Urteil: 10 Jahre für die Schecks, dazu 2 Jahre für die Flucht.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: 1971 – Zeile 50: Das Urteil: zehn Jahre für die Schecks, dazu zwei Jahre für ",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 50: Das Urteil: zehn Jahre für die Schecks, dazu zwei Jahre für ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Doch 1974 ist er auf Bewährung frei, nach rund 2 Jahren im Bundesgefängnis in Virginia.",
+  "sek": 3.6,
+  "zeigt": "Zeitsprung-Uhr: 1974 – Zeile 51: Doch neunzehnhundertvierundsiebzig ist er auf Bewährung frei",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Virginia · Februar 1974 – Zeile 51: Doch neunzehnhundertvierundsiebzig ist er auf Bewährung frei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Und noch im selben Jahr wird er in Texas erneut festgenommen, wegen Diebstahls.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Texas · 1974 – Zeile 52: Und noch im selben Jahr wird er in Texas erneut festgenommen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 52) – Zeile 52: Und noch im selben Jahr wird er in Texas erneut festgenommen",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Der Journalist Javier Leiva rechnet nach: Zwischen 1965 und 1970 war Abagnale nur wenige Monate frei.",
+  "sek": 3.8,
+  "zeigt": "Fahndungsplakat: JAVIER LEIVA – Zeile 53: Der Journalist Javier Leiva rechnet nach: Zwischen neunzehnh",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 53) – Zeile 53: Der Journalist Javier Leiva rechnet nach: Zwischen neunzehnh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Wie wird aus diesem Lebenslauf der berühmteste Hochstapler der Welt?",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 54) – Zeile 54: Wie wird aus diesem Lebenslauf der berühmteste Hochstapler d",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:legende",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 54: Wie wird aus diesem Lebenslauf der berühmteste Hochstapler d",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Ab 1975 berät Abagnale Banken, wie man gefälschte Schecks erkennt.",
+  "sek": 4.1,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE ZWEITE KARRIERE – Zeile 55: Ab neunzehnhundertfünfundsiebzig berät Abagnale Banken, wie ",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Erzählkästchen: ab 1975 · Berater für Banken – Zeile 55: Ab neunzehnhundertfünfundsiebzig berät Abagnale Banken, wie ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Er sitzt in Fernsehshows und Talkshows. Laut Logan prüft dort kaum jemand seine Geschichte.",
+  "sek": 3.4,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 56) – Zeile 56: Er sitzt in Fernsehshows und Talkshows. Laut Logan prüft dor",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 56: Er sitzt in Fernsehshows und Talkshows. Laut Logan prüft dor",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "1978 haken zwei Reporter nach. Die Fluggesellschaft bestreitet den Millionenschaden.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: San Francisco · Oklahoma · 1978 – Zeile 57: Neunzehnhundertachtundsiebzig haken zwei Reporter nach. Die ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:widerspruch",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 57) – Zeile 57: Neunzehnhundertachtundsiebzig haken zwei Reporter nach. Die ",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Doch ihre Artikel bleiben laut Logan Lokalnachrichten. Abagnale sagt, die Betrogenen schämten sich eben.",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 58) – Zeile 58: Doch ihre Artikel bleiben laut Logan Lokalnachrichten. Abagn",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 58: Doch ihre Artikel bleiben laut Logan Lokalnachrichten. Abagn",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "1980 erscheint sein Buch. Die Filmrechte verkauft er für 250000 Dollar.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: 1980 · das Buch · Filmrechte 250.000 $ – Zeile 59: Neunzehnhundertachtzig erscheint sein Buch. Die Filmrechte v",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 59) – Zeile 59: Neunzehnhundertachtzig erscheint sein Buch. Die Filmrechte v",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "2002 kommt der Film von Steven Spielberg in die Kinos. Ein Welterfolg.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: 2002 · Kinostart – Zeile 60: Zweitausendzwei kommt der Film von Steven Spielberg in die K",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:reaktion",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 60) – Zeile 60: Zweitausendzwei kommt der Film von Steven Spielberg in die K",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Für Vorträge bekommt er laut Berichten 20000 bis 30000 Dollar pro Auftritt.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: PRO VORTRAG · LAUT BERICHTEN HONORAR – Zeile 61: Für Vorträge bekommt er laut Berichten zwanzig- bis dreißigt",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 61: Für Vorträge bekommt er laut Berichten zwanzig- bis dreißigt",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "2002 räumt er ein: Auf der Liste der meistgesuchten Verbrecher stand er nie. Arzt und Anwalt sei er nur ein paar Tage gewesen.",
+  "sek": 3.5,
+  "zeigt": "Schlagzeile knallt: NIE AUF DER LISTE – Zeile 62: Zweitausendzwei räumt er ein: Auf der Liste der meistgesucht",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 62) – Zeile 62: Zweitausendzwei räumt er ein: Auf der Liste der meistgesucht",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.5,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 62) – Zeile 62: Zweitausendzwei räumt er ein: Auf der Liste der meistgesucht",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "2022 konfrontiert ihn Javier Leiva mit den Akten. Wenig später erklärt Abagnale öffentlich, er habe nie gelogen.",
+  "sek": 4.0,
+  "zeigt": "Zeitsprung-Uhr: 2022 – Zeile 63: Zweitausendzweiundzwanzig konfrontiert ihn Javier Leiva mit ",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Las Vegas · Juni 2022 – Zeile 63: Zweitausendzweiundzwanzig konfrontiert ihn Javier Leiva mit ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Für Buch und Film sei er nicht verantwortlich. Logans Buch hatte er schon zuvor keines Kommentars würdig genannt.",
+  "sek": 2.8,
+  "zeigt": "Schlagzeile knallt: ABAGNALE BESTREITET – Zeile 64: Für Buch und Film sei er nicht verantwortlich. Logans Buch h",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:reaktion",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 64) – Zeile 64: Für Buch und Film sei er nicht verantwortlich. Logans Buch h",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 64) – Zeile 64: Für Buch und Film sei er nicht verantwortlich. Logans Buch h",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Der junge Pilot in der Flughafenhalle hat so vielleicht nie existiert. Aber seine Geschichte fliegt bis heute um die Welt.",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 65) – Zeile 65: Der junge Pilot in der Flughafenhalle hat so vielleicht nie ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:deutung",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 65) – Zeile 65: Der junge Pilot in der Flughafenhalle hat so vielleicht nie ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 65: Der junge Pilot in der Flughafenhalle hat so vielleicht nie ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "War Abagnale ein genialer Betrüger, ein noch besserer Erzähler, oder wollten wir uns einfach gern täuschen lassen?",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DREI DEUTUNGEN – Zeile 66: War Abagnale ein genialer Betrüger, ein noch besserer Erzähl",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:deutung",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 66: War Abagnale ein genialer Betrüger, ein noch besserer Erzähl",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Was glaubst du: Wer trägt mehr Verantwortung, der Mann, der die Legende erzählt hat, oder alle, die sie nie geprüft haben? Schreib es in die Kommentare. Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.",
+  "sek": 4.1,
+  "zeigt": "Erzählkästchen: Abonnieren · Glocke aktivieren – Zeile 67: Was glaubst du: Wer trägt mehr Verantwortung, der Mann, der ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 67) – Zeile 67: Was glaubst du: Wer trägt mehr Verantwortung, der Mann, der ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 67) – Zeile 67: Was glaubst du: Wer trägt mehr Verantwortung, der Mann, der ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Licht im Panel flackert – Zeile 67: Was glaubst du: Wer trägt mehr Verantwortung, der Mann, der ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ }
+]
