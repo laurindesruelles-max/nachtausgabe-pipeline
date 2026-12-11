@@ -1,0 +1,1801 @@
+[
+ {
+  "satz": "Montagmorgen, 17. Februar 2003, Antwerpen. Zwei Stockwerke unter der Erde steht eine Tresortür offen.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Antwerpen · Montag, 17. Februar 2003 – Zeile 1: Montagmorgen, siebzehnter Februar zweitausenddrei, Antwerpen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 1) – Zeile 1: Montagmorgen, siebzehnter Februar zweitausenddrei, Antwerpen",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Dahinter: aufgebrochene Schließfächer. Auf dem Boden liegen Umschläge, Papiere und vergessene Steine.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Diamantenraub von Antwerpen – Zeile 2: Dahinter: aufgebrochene Schließfächer. Auf dem Boden liegen ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 2) – Zeile 2: Dahinter: aufgebrochene Schließfächer. Auf dem Boden liegen ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Es ist der Tresor des Diamantenzentrums, mitten im Diamantenviertel. Mehr als 100 Fächer sind leer.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Diamantenzentrum · zwei Etagen unter der Erde – Zeile 3: Es ist der Tresor des Diamantenzentrums, mitten im Diamanten",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 3) – Zeile 3: Es ist der Tresor des Diamantenzentrums, mitten im Diamanten",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Am Gebäude gibt es keine Einbruchsspuren. Und kein Alarm ist losgegangen.",
+  "sek": 2.8,
+  "zeigt": "Schlagzeile knallt: KEIN ALARM – Zeile 4: Am Gebäude gibt es keine Einbruchsspuren. Und kein Alarm ist",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 4) – Zeile 4: Am Gebäude gibt es keine Einbruchsspuren. Und kein Alarm ist",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wie kommt eine Bande durch 10 Sicherheitsebenen? Und wo sind die Diamanten heute?",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 5) – Zeile 5: Wie kommt eine Bande durch zehn Sicherheitsebenen? Und wo si",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 5: Wie kommt eine Bande durch zehn Sicherheitsebenen? Und wo si",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Die Antwort beginnt ausgerechnet mit einem halb gegessenen Salamibrot, gefunden in einem kleinen Wald.",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 6) – Zeile 6: Die Antwort beginnt ausgerechnet mit einem halb gegessenen S",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:brot",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 6: Die Antwort beginnt ausgerechnet mit einem halb gegessenen S",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Heute Nacht erfährst du, wie der Coup geplant wurde, welcher Fehler die Täter verriet und warum die Beute bis heute verschwunden ist.",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie der Coup geplant wurde, welcher",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie der Coup geplant wurde, welcher",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 7: Heute Nacht erfährst du, wie der Coup geplant wurde, welcher",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Der Diamantenraub von Antwerpen. Das ist die Geschichte der heutigen Nachtausgabe.",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 8) – Zeile 8: Der Diamantenraub von Antwerpen. Das ist die Geschichte der ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 8) – Zeile 8: Der Diamantenraub von Antwerpen. Das ist die Geschichte der ",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Antwerpen in Belgien, seit Jahrhunderten einer der wichtigsten Plätze für Diamanten auf der Welt.",
+  "sek": 3.3,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER MIETER – Zeile 9: Antwerpen in Belgien, seit Jahrhunderten einer der wichtigst",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "2D-Grafik im Panel: BELGIEN · ANTWERPEN – Zeile 9: Antwerpen in Belgien, seit Jahrhunderten einer der wichtigst",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 9: Antwerpen in Belgien, seit Jahrhunderten einer der wichtigst",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Gleich neben dem Hauptbahnhof liegt das Diamantenviertel: ein paar Straßen voller Händler, Schleifer und Kameras.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Diamantenviertel · am Hauptbahnhof – Zeile 10: Gleich neben dem Hauptbahnhof liegt das Diamantenviertel: ei",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 10) – Zeile 10: Gleich neben dem Hauptbahnhof liegt das Diamantenviertel: ei",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Hier steht das Diamantenzentrum. Händler mieten Büros im Haus und Schließfächer im Keller.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Büros oben · Tresor im Keller – Zeile 11: Hier steht das Diamantenzentrum. Händler mieten Büros im Hau",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 11) – Zeile 11: Hier steht das Diamantenzentrum. Händler mieten Büros im Hau",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Vieles in diesem Geschäft läuft per Handschlag, ohne viel Papier. Alles beruht auf Vertrauen.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: ein Handschlag statt Vertrag – Zeile 12: Vieles in diesem Geschäft läuft per Handschlag, ohne viel Pa",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 12) – Zeile 12: Vieles in diesem Geschäft läuft per Handschlag, ohne viel Pa",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Im November 2000 zieht ein neuer Mieter ein. Ein Italiener, der bei Turin lebt.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: November 2000 – Zeile 13: Im November zweitausend zieht ein neuer Mieter ein. Ein Ital",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 13) – Zeile 13: Im November zweitausend zieht ein neuer Mieter ein. Ein Ital",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Er gibt sich als Händler für Edelsteine aus und mietet ein Büro, über eine Scheinfirma.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: Händler für Edelsteine? · Scheinfirma – Zeile 14: Er gibt sich als Händler für Edelsteine aus und mietet ein B",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 14) – Zeile 14: Er gibt sich als Händler für Edelsteine aus und mietet ein B",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Sein Name: Leonardo Notarbartolo.",
+  "sek": 2.7,
+  "zeigt": "2D-Grafik im Panel: – Zeile 15: Sein Name: Leonardo Notarbartolo.",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Mit dem Büro bekommt er, was er wirklich will: ein eigenes Schließfach im Tresor.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: ein eigenes Schließfach – Zeile 16: Mit dem Büro bekommt er, was er wirklich will: ein eigenes S",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 16) – Zeile 16: Mit dem Büro bekommt er, was er wirklich will: ein eigenes S",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Über zwei Jahre lang geht er dort ein und aus. Für die Wachleute ist er ein vertrautes Gesicht.",
+  "sek": 2.8,
+  "zeigt": "Zeitsprung-Uhr: 2003 – Zeile 17: Über zwei Jahre lang geht er dort ein und aus. Für die Wachl",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: gut zwei Jahre · ein vertrautes Gesicht – Zeile 17: Über zwei Jahre lang geht er dort ein und aus. Für die Wachl",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 17) – Zeile 17: Über zwei Jahre lang geht er dort ein und aus. Für die Wachl",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Der Tresor liegt 2 Stockwerke unter der Erde, hinter einer Stahltür, die laut dem Magazin Wired 3 Tonnen wiegt.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Stahltür · drei Tonnen · laut Wired – Zeile 18: Der Tresor liegt zwei Stockwerke unter der Erde, hinter eine",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 18) – Zeile 18: Der Tresor liegt zwei Stockwerke unter der Erde, hinter eine",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 18: Der Tresor liegt zwei Stockwerke unter der Erde, hinter eine",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Wired zählt später 10 Sicherheitsebenen. Darunter ein Zahlenschloss, ein Magnetfeld, ein Wärmemelder und ein Lichtsensor.",
+  "sek": 3.6,
+  "zeigt": "2D-Grafik im Panel: DER TRESOR · LAUT WIRED ZAHLENSCHLOSS · MAGNETFELD · WÄRME · LICHT – Zeile 19: Wired zählt später zehn Sicherheitsebenen. Darunter ein Zahl",
+  "animation": "GESUCHT-Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 19: Wired zählt später zehn Sicherheitsebenen. Darunter ein Zahl",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dazu Kameras, ein Stahlgitter und ein Wachmann.",
+  "sek": 3.9,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 20) – Zeile 20: Dazu Kameras, ein Stahlgitter und ein Wachmann.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Später erzählt Notarbartolo, er habe den Tresor heimlich gefilmt.",
+  "sek": 2.4,
+  "zeigt": "Erzählkästchen: so erzählt es Notarbartolo – Zeile 21: Später erzählt Notarbartolo, er habe den Tresor heimlich gef",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 21) – Zeile 21: Später erzählt Notarbartolo, er habe den Tresor heimlich gef",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Doch allein schafft das niemand. Er braucht eine Mannschaft.",
+  "sek": 2.4,
+  "zeigt": "Erzählkästchen: Turin – Zeile 22: Doch allein schafft das niemand. Er braucht eine Mannschaft.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 22) – Zeile 22: Doch allein schafft das niemand. Er braucht eine Mannschaft.",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Man nennt sie später die Schule von Turin. Ihre Spitznamen: das Genie, das Monster und Speedy.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: das Genie · das Monster · Speedy – Zeile 23: Man nennt sie später die Schule von Turin. Ihre Spitznamen: ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 23) – Zeile 23: Man nennt sie später die Schule von Turin. Ihre Spitznamen: ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Und ein vierter Mann, den sie nur den König der Schlüssel nennen.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: DIE SCHULE VON TURIN – Zeile 24: Und ein vierter Mann, den sie nur den König der Schlüssel ne",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 24: Und ein vierter Mann, den sie nur den König der Schlüssel ne",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Wer dieser König der Schlüssel ist, weiß bis heute niemand.",
+  "sek": 2.6,
+  "zeigt": "Schlagzeile knallt: UNBEKANNT – Zeile 25: Wer dieser König der Schlüssel ist, weiß bis heute niemand.",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:koenig",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 25) – Zeile 25: Wer dieser König der Schlüssel ist, weiß bis heute niemand.",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Samstag, 15. Februar 2003. In Antwerpen läuft ein großes Tennisturnier.",
+  "sek": 4.1,
+  "zeigt": "Extrablatt aus der Druckerpresse: DAS WOCHENENDE – Zeile 26: Samstag, fünfzehnter Februar zweitausenddrei. In Antwerpen l",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Erzählkästchen: Samstag, 15. Februar 2003 – Zeile 26: Samstag, fünfzehnter Februar zweitausenddrei. In Antwerpen l",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Viele Polizisten sind dort im Einsatz. Im Diamantenzentrum hat an diesem Wochenende nur ein Wachmann Dienst.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: ein einziger Wachmann – Zeile 27: Viele Polizisten sind dort im Einsatz. Im Diamantenzentrum h",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 27) – Zeile 27: Viele Polizisten sind dort im Einsatz. Im Diamantenzentrum h",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "In der Nacht steigen die Männer hinunter zum Tresor. Wie sie ins Haus kamen, ist bis heute umstritten.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Samstagnacht – Zeile 28: In der Nacht steigen die Männer hinunter zum Tresor. Wie sie",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:eingang",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 28) – Zeile 28: In der Nacht steigen die Männer hinunter zum Tresor. Wie sie",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 28: In der Nacht steigen die Männer hinunter zum Tresor. Wie sie",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Die Polizei vermutet einen nachgemachten Schlüssel zur Garage. Notarbartolo spricht von einem Balkon.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: ZWEI VERSIONEN – Zeile 29: Die Polizei vermutet einen nachgemachten Schlüssel zur Garag",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:eingang",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 29: Die Polizei vermutet einen nachgemachten Schlüssel zur Garag",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Am Tresor beginnt, so schildert er es, die Feinarbeit. Haarspray auf den Wärmemelder. Klebeband über den Lichtsensor.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DIE TRICKS · LAUT NOTARBARTOLO – Zeile 30: Am Tresor beginnt, so schildert er es, die Feinarbeit. Haars",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wie",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 30: Am Tresor beginnt, so schildert er es, die Feinarbeit. Haars",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Eine Platte aus Aluminium soll den Magnetalarm an der Tür überlistet haben.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: laut Notarbartolo – Zeile 31: Eine Platte aus Aluminium soll den Magnetalarm an der Tür üb",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 31) – Zeile 31: Eine Platte aus Aluminium soll den Magnetalarm an der Tür üb",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Ein Ermittler erzählt später von einem Schild aus Styropor, an einem Besenstiel, vor dem Wärmemelder.",
+  "sek": 3.6,
+  "zeigt": "Erzählkästchen: laut einem Ermittler – Zeile 32: Ein Ermittler erzählt später von einem Schild aus Styropor, ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 32) – Zeile 32: Ein Ermittler erzählt später von einem Schild aus Styropor, ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Dann stehen sie im Tresor. Reihe um Reihe Schließfächer, vom Boden bis zur Decke.",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 33) – Zeile 33: Dann stehen sie im Tresor. Reihe um Reihe Schließfächer, vom",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 33) – Zeile 33: Dann stehen sie im Tresor. Reihe um Reihe Schließfächer, vom",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Sie brechen ein Schließfach nach dem anderen auf. Stunde um Stunde.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Stunde um Stunde – Zeile 34: Sie brechen ein Schließfach nach dem anderen auf. Stunde um ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 34) – Zeile 34: Sie brechen ein Schließfach nach dem anderen auf. Stunde um ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Diamanten, Gold, Schmuck und Bargeld wandern in Taschen.",
+  "sek": 2.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 35) – Zeile 35: Diamanten, Gold, Schmuck und Bargeld wandern in Taschen.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 35) – Zeile 35: Diamanten, Gold, Schmuck und Bargeld wandern in Taschen.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Am Ende sind weit mehr als 100 Fächer geöffnet. Frühe Berichte sprechen von 123, spätere von 109.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: GEÖFFNETE FÄCHER · BERICHTE 2003 SPÄTERE ZÄHLUNG: 109 – Zeile 36: Am Ende sind weit mehr als hundert Fächer geöffnet. Frühe Be",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 36: Am Ende sind weit mehr als hundert Fächer geöffnet. Frühe Be",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Am Sonntag fahren die Männer davon. Niemand hat etwas bemerkt.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Sonntag · Abfahrt – Zeile 37: Am Sonntag fahren die Männer davon. Niemand hat etwas bemerk",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 37) – Zeile 37: Am Sonntag fahren die Männer davon. Niemand hat etwas bemerk",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Montagmorgen. Das Personal kommt in den Keller und sieht das Chaos.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Montag, 17. Februar 2003 · morgens – Zeile 38: Montagmorgen. Das Personal kommt in den Keller und sieht das",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 38) – Zeile 38: Montagmorgen. Das Personal kommt in den Keller und sieht das",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Auf dem Boden liegen Steine, die die Täter zurückgelassen haben. Offenbar war die Beute zu viel zum Tragen.",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 39) – Zeile 39: Auf dem Boden liegen Steine, die die Täter zurückgelassen ha",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 39) – Zeile 39: Auf dem Boden liegen Steine, die die Täter zurückgelassen ha",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 39: Auf dem Boden liegen Steine, die die Täter zurückgelassen ha",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Die Schätzungen der Beute reichen von rund 100 Millionen Dollar bis zu fast einer halben Milliarde. Das Guinness-Buch führt ihn als größten Diamantenraub der Welt.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Schätzung – Zeile 40: Die Schätzungen der Beute reichen von rund hundert Millionen",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 40) – Zeile 40: Die Schätzungen der Beute reichen von rund hundert Millionen",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 40: Die Schätzungen der Beute reichen von rund hundert Millionen",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Notarbartolo selbst behauptet später: Es waren nur rund 20 Millionen Dollar.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: DIE BEUTE · SCHÄTZUNGEN – Zeile 41: Notarbartolo selbst behauptet später: Es waren nur rund zwan",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:taeter",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 41: Notarbartolo selbst behauptet später: Es waren nur rund zwan",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Die Täter scheinen spurlos verschwunden. Die Polizei steht vor einem Rätsel.",
+  "sek": 2.8,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 42) – Zeile 42: Die Täter scheinen spurlos verschwunden. Die Polizei steht v",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 42) – Zeile 42: Die Täter scheinen spurlos verschwunden. Die Polizei steht v",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 26
+ },
+ {
+  "satz": "Doch an der Autobahn zwischen Antwerpen und Brüssel ärgert sich ein älterer Mann über Müll in seinem Wald.",
+  "sek": 3.8,
+  "zeigt": "Extrablatt aus der Druckerpresse: DAS SALAMIBROT – Zeile 43: Doch an der Autobahn zwischen Antwerpen und Brüssel ärgert s",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "2D-Grafik im Panel: DER MÜLLFUND · AN DER E19 – Zeile 43: Doch an der Autobahn zwischen Antwerpen und Brüssel ärgert s",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 43: Doch an der Autobahn zwischen Antwerpen und Brüssel ärgert s",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Immer wieder laden Fremde dort ihren Abfall ab. Diesmal findet er Säcke voller Papiere.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: ein Wald an der Autobahn E19 – Zeile 44: Immer wieder laden Fremde dort ihren Abfall ab. Diesmal find",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 44) – Zeile 44: Immer wieder laden Fremde dort ihren Abfall ab. Diesmal find",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "In den Säcken: Umschläge des Diamantenzentrums, Videokassetten und ein halb gegessenes Salamibrot.",
+  "sek": 3.0,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 45) – Zeile 45: In den Säcken: Umschläge des Diamantenzentrums, Videokassett",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:rechnung",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 45: In den Säcken: Umschläge des Diamantenzentrums, Videokassett",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Und eine zerrissene Rechnung, ausgestellt auf den Namen Leonardo Notarbartolo.",
+  "sek": 2.6,
+  "zeigt": "2D-Grafik im Panel: – Zeile 46: Und eine zerrissene Rechnung, ausgestellt auf den Namen Leon",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:taeter",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 46: Und eine zerrissene Rechnung, ausgestellt auf den Namen Leon",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Der Mann ruft die Polizei. Die Ermittler setzen die Fetzen zusammen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Fetzen für Fetzen – Zeile 47: Der Mann ruft die Polizei. Die Ermittler setzen die Fetzen z",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 47) – Zeile 47: Der Mann ruft die Polizei. Die Ermittler setzen die Fetzen z",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Laut mehreren Berichten finden sie am Brot später auch Spuren von Erbgut.",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: laut mehreren Berichten – Zeile 48: Laut mehreren Berichten finden sie am Brot später auch Spure",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 48) – Zeile 48: Laut mehreren Berichten finden sie am Brot später auch Spure",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Warum lag der Müll ausgerechnet dort? Notarbartolo erzählt: Speedy bekam auf der Fahrt Panik und wollte die Säcke sofort loswerden.",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: so erzählt es Notarbartolo – Zeile 49: Warum lag der Müll ausgerechnet dort? Notarbartolo erzählt: ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Sprechblase: ['Weg mit den Säcken!'] – Zeile 49: Warum lag der Müll ausgerechnet dort? Notarbartolo erzählt: ",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 49) – Zeile 49: Warum lag der Müll ausgerechnet dort? Notarbartolo erzählt: ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Am 21. Februar kommt Notarbartolo zurück ins Diamantenzentrum. Ein Wachmann alarmiert die Polizei.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Freitag, 21. Februar 2003 – Zeile 50: Am einundzwanzigsten Februar kommt Notarbartolo zurück ins D",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 50) – Zeile 50: Am einundzwanzigsten Februar kommt Notarbartolo zurück ins D",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Notarbartolo wird festgenommen. Ein Vertreter der Justiz nennt den Plan später einen Geniestreich in seiner Einfachheit.",
+  "sek": 3.8,
+  "zeigt": "Schlagzeile knallt: FESTGENOMMEN – Zeile 51: Notarbartolo wird festgenommen. Ein Vertreter der Justiz nen",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Blitzlicht im Panel (Szene: Zeile 51) – Zeile 51: Notarbartolo wird festgenommen. Ein Vertreter der Justiz nen",
+  "animation": "Blitzlicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Auch das Genie, das Monster und Speedy werden ermittelt. Nur einer taucht nie auf: der König der Schlüssel.",
+  "sek": 2.8,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 52) – Zeile 52: Auch das Genie, das Monster und Speedy werden ermittelt. Nur",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:koenig",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 52) – Zeile 52: Auch das Genie, das Monster und Speedy werden ermittelt. Nur",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 52: Auch das Genie, das Monster und Speedy werden ermittelt. Nur",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 43
+ },
+ {
+  "satz": "Mai 2005, Antwerpen. Das Urteil: 10 Jahre Haft für Notarbartolo.",
+  "sek": 4.1,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE VERSCHWUNDENE BEUTE – Zeile 53: Mai zweitausendfünf, Antwerpen. Das Urteil: zehn Jahre Haft ",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Zeitsprung-Uhr: 2005 – Zeile 53: Mai zweitausendfünf, Antwerpen. Das Urteil: zehn Jahre Haft ",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Die drei Komplizen erhalten jeweils 5 Jahre Haft. Zusammen sollen sie 4,5 Millionen Euro Schadenersatz zahlen.",
+  "sek": 3.8,
+  "zeigt": "2D-Grafik im Panel: ANTWERPEN · MAI 2005 – Zeile 54: Die drei Komplizen erhalten jeweils fünf Jahre Haft. Zusamme",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 54: Die drei Komplizen erhalten jeweils fünf Jahre Haft. Zusamme",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Doch die Beute bleibt verschwunden. Fast alle Diamanten fehlen bis heute.",
+  "sek": 2.8,
+  "zeigt": "Schlagzeile knallt: BEUTE VERSCHWUNDEN – Zeile 55: Doch die Beute bleibt verschwunden. Fast alle Diamanten fehl",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:beute",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 55) – Zeile 55: Doch die Beute bleibt verschwunden. Fast alle Diamanten fehl",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "2009 kommt Notarbartolo auf Bewährung frei. Im selben Jahr kontrolliert ihn die italienische Polizei.",
+  "sek": 3.4,
+  "zeigt": "Zeitsprung-Uhr: 2009 – Zeile 56: Zweitausendneun kommt Notarbartolo auf Bewährung frei. Im se",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Italien · 2009 – Zeile 56: Zweitausendneun kommt Notarbartolo auf Bewährung frei. Im se",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Im Auto: 21 Umschläge mit Diamanten. Sein Anwalt sagt, es seien billige Industriediamanten.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: ITALIEN · 2009 LAUT ANWALT: INDUSTRIEDIAMANTEN – Zeile 57: Im Auto: einundzwanzig Umschläge mit Diamanten. Sein Anwalt ",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 57: Im Auto: einundzwanzig Umschläge mit Diamanten. Sein Anwalt ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Weil er gegen die Auflagen verstößt und keinen Schadenersatz zahlt, wird er 2013 am Flughafen von Paris erneut festgenommen.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: JANUAR 2013 · FLUGHAFEN PARIS – Zeile 58: Weil er gegen die Auflagen verstößt und keinen Schadenersatz",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 58: Weil er gegen die Auflagen verstößt und keinen Schadenersatz",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 58: Weil er gegen die Auflagen verstößt und keinen Schadenersatz",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "2017 ist er wieder frei. Und er erzählt eine ganz andere Geschichte.",
+  "sek": 3.0,
+  "zeigt": "Zeitsprung-Uhr: 2017 – Zeile 59: Zweitausendsiebzehn ist er wieder frei. Und er erzählt eine ",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:version",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: 2017 · wieder frei – Zeile 59: Zweitausendsiebzehn ist er wieder frei. Und er erzählt eine ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Ein Diamantenhändler habe den Raub bei ihm bestellt, sagt Notarbartolo. Ein inszenierter Betrug an der Versicherung.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: seine Version · unbelegt – Zeile 60: Ein Diamantenhändler habe den Raub bei ihm bestellt, sagt No",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 60) – Zeile 60: Ein Diamantenhändler habe den Raub bei ihm bestellt, sagt No",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Ermittler und Fachleute halten das für unglaubwürdig. Ein großer Teil der Ware war offenbar gar nicht versichert.",
+  "sek": 4.0,
+  "zeigt": "Schlagzeile knallt: UNGLAUBWÜRDIG – Zeile 61: Ermittler und Fachleute halten das für unglaubwürdig. Ein gr",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:version",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 61) – Zeile 61: Ermittler und Fachleute halten das für unglaubwürdig. Ein gr",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "2024 besucht ihn eine belgische Zeitung in einem Dorf bei Turin.",
+  "sek": 2.8,
+  "zeigt": "Zeitsprung-Uhr: 2024 – Zeile 62: Zweitausendvierundzwanzig besucht ihn eine belgische Zeitung",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: ein Dorf bei Turin · 2024 – Zeile 62: Zweitausendvierundzwanzig besucht ihn eine belgische Zeitung",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Dort sagt er: Ich würde es wieder tun. Aber viel besser.",
+  "sek": 2.8,
+  "zeigt": "Sprechblase: ['Ich würde es wieder tun.', 'Aber viel besser.'] – Zeile 63: Dort sagt er: Ich würde es wieder tun. Aber viel besser.",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 63) – Zeile 63: Dort sagt er: Ich würde es wieder tun. Aber viel besser.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Zurück in Antwerpen, 2 Stockwerke unter der Erde. Hier hat alles begonnen, und hier bleibt eine Frage offen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Antwerpen · zwei Etagen unter der Erde – Zeile 64: Zurück in Antwerpen, zwei Stockwerke unter der Erde. Hier ha",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 64) – Zeile 64: Zurück in Antwerpen, zwei Stockwerke unter der Erde. Hier ha",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 64) – Zeile 64: Zurück in Antwerpen, zwei Stockwerke unter der Erde. Hier ha",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Hat die Bande die Steine längst verkauft? Liegen sie noch irgendwo versteckt? Oder war die Beute viel kleiner, als alle glauben?",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: DREI DEUTUNGEN – Zeile 65: Hat die Bande die Steine längst verkauft? Liegen sie noch ir",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:beute",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 65: Hat die Bande die Steine längst verkauft? Liegen sie noch ir",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 65: Hat die Bande die Steine längst verkauft? Liegen sie noch ir",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "Was glaubst du: Wo sind die Diamanten von Antwerpen heute? Schreib es in die Kommentare. Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.",
+  "sek": 3.9,
+  "zeigt": "Erzählkästchen: Abonnieren · Glocke aktivieren – Zeile 66: Was glaubst du: Wo sind die Diamanten von Antwerpen heute? S",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.9,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 66) – Zeile 66: Was glaubst du: Wo sind die Diamanten von Antwerpen heute? S",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ },
+ {
+  "satz": "",
+  "sek": 3.9,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 66) – Zeile 66: Was glaubst du: Wo sind die Diamanten von Antwerpen heute? S",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 53
+ }
+]

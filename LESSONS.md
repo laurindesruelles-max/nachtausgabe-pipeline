@@ -54,6 +54,7 @@
 | 004 | 01.12.2026 | Er sprang mit 200.000 Dollar aus einem Flugzeug – und verschwand für immer (D. B. Cooper, Upload Do 03.12., 20:00) | 9:39 | 138 (61 Bilder à 0,75 ≈ 46 + 80 Sprachzeilen ≈ 92) |
 | 005 | 04.12.2026 | Die Mafia versteckte Heroin in Pizzerien – und das FBI hörte mit (Pizza Connection, Upload So 06.12., 20:00) | 10:15 | 90 (59 Bilder à 0,75 ≈ 44 + 75 Sprachzeilen ≈ 46) |
 | 006 | 08.12.2026 | Der berühmteste Hochstapler der Welt – und seine größte Lüge war sein Leben (Frank Abagnale, Upload Do 10.12., 20:00) | 8:59 | 127 (59 Bilder à 0,75 ≈ 44 + 67 Sprachzeilen ≈ 83) |
+| 007 | 11.12.2026 | Verraten von einem Sandwich: Der größte Diamantenraub der Welt (Antwerpen 2003, Upload So 13.12., 20:00) | 8:51 | ≈ 80 (52 Bilder à 0,75 low + 2 Heros à 1,25 + 69 Sprachzeilen) |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -139,3 +140,13 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - Sterling spricht „Abagnale“ sauber (ASR „Abagnal“), „Javier Leiva“ ok. Keine neuen Problemwörter.
 - Bild: GPT Image zeichnete einen männlichen Journalisten als Frau → Geschlecht im Prompt immer ausdrücklich nennen.
 - Kosten 127 Credits: Stimme ≈ 1,2 Credits pro Zeile ist der größte Posten. Für 40–50 Credits müsste Laurin entscheiden (billigere Stimme/Turbo, weniger Zeilen oder billigeres Bildmodell).
+
+## Erkenntnisse aus 007 (11.12.2026)
+- **Bildkosten:** gpt_image_2_6 kostet ohne Angabe jetzt 1,25 Credits (Standard = high). Mit `quality: "low"` wieder 0,75 – Qualität im Comic-Noir-Look sichtbar gleich gut (Kontaktbogen geprüft). Immer `quality: "low"` setzen; Heros (Thumbnail) ruhig mit Standard.
+- **14 Motion-Clips statt Panels** (Karte, Flip, Raster, Stapel, Ablauf, Zähler, Balken) → 52 Bilder; Gesamt ≈ 80 Credits statt 127.
+- Higgsfield NSFW: Prompts mit „Sensor austricksen“ (Aluplatte zwischen Magnetkontakten, Schaumstoff vor Wärmemelder) blockiert → neutral beschreiben („thin metal sheet tucked against the door frame“, „broom with a foam block toward a small box on the ceiling“).
+- Sterling: „Gut zwei Jahre“ am Satzanfang → „Güd“ (→ „Über zwei Jahre“), „Ein Fach nach dem anderen“ → „Einfach“ (→ „ein Schließfach nach dem anderen“), „Seine drei Komplizen bekommen je“ verschliffen (→ „Die drei Komplizen erhalten jeweils“). „Notarbartolo“, „Coup“, „Wired“ spricht er korrekt.
+- **Hook:** gesprochene Frage kam erst bei ≈ 35 s (Szene baute das Rätsel 4 Zeilen lang auf). Nächstes Mal die Frage spätestens in Zeile 2.
+- **True Peak:** render.py lieferte −1,5 dBTP vor, −0,2 dBTP nach AAC → sk.py check Exit 1. Fix ohne Neu-Render: `-af "volume=-0.6dB,alimiter=limit=0.70:attack=1:release=60:level=false" -c:a aac -b:a 256k` → −14,6 LUFS, −2,4 dBTP, earshot weiter launch-grade (loudest 3 s genau 3,0 LU – Grenze!).
+- earshot listen-Extra: `pip` muss mit `--index-url https://pypi.org/simple` laufen (download.pytorch.org ist gesperrt); `matplotlib pillow` für `sk.py check` mitinstallieren.
+- Gemini halluzinierte wieder (Kau-Geräusch, Vögel, Tastatur) – Gegencheck am 20-s-Ausschnitt bestätigte nichts.

@@ -1,0 +1,9 @@
+# Sound-Check final.mp4
+
+- Lautheit: -14.6 LUFS (Ziel −14 ±1,5), True Peak -2.4 dBTP (Ziel ≤ −1)
+- Effektdichte: nur mit --cues (Effektliste der Engine)
+- Sync zu den Schnitten: 94 cuts: 33% have an onset within 1 frame (chance 39%), 78% within 100 ms, median |offset| 45 ms; 6% land on a strong accent (>= 13 dB over the bed) within 1 frame (chance 8%); 1 met by a whoosh / riser peak; 8 only by a level peak (soft whoosh / swell?); 12 without a hit: 0:11
+- Bildbogen: /home/claude/na-work/qa_sound/sheet.png (mit Read ansehen)
+
+## Earshot-Hörprotokoll
+mix.wav: 0:00.00-8:51.86 (531.9 s). Loudness -14.6 LUFS integrated, true peak -2.4 dBTP, LRA 4.1 LU; loudest 3:24.50-3:27.50 (-11.6 LUFS short-term). No steady beat grid (pulse clarity 0.14 < 0.15). 9 section(s): 0:00.00-1:36.24 jazz music, vocal chop, confident and cool | also: spray (AST) | voice: voice-over narration; 1:36.24-1:54.81 inspirational corporate background music?, brass section; 1:54.81-2:42.23 inspirational corporate background music, vocal chop, confident and cool; 2:42.23-3:45.77 inspirational corporate background music?, pizzicato strings; 3:45.77-4:11.09 jazz music?, pizzicato strings; 4:11.09-5:26.58 inspirational corporate background music?, vocal chop. 3149 events (5.9/s); 20 tagged (9 note, 3 key, 2 ui, 2 hit, 2 voice, 1 foley, 1 drum; tags are hints). Strongest accents over a running bed: 8:43.36 +35 dB, 6:41.23 +33 dB, 0:00.71 +32 dB. Sync to 94 cuts: 33% have an onset within 1 frame (chance 39%), 78% within 100 ms, median |offset| 45 ms; 6% land on a strong accent (>= 13 dB over the bed) within 1 frame (chance 8%); 1 met by a whoosh / riser peak; 8 only by a level peak (soft whoosh / swell?); 12 without a hit: 0:11.33, 1:42.90, 3:13.57, 5:22.93, 5:40.90, 5:56.73.
