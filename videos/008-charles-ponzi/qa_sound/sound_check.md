@@ -1,0 +1,9 @@
+# Sound-Check final.mp4
+
+- Lautheit: -14.6 LUFS (Ziel −14 ±1,5), True Peak -2.3 dBTP (Ziel ≤ −1)
+- Effektdichte: nur mit --cues (Effektliste der Engine)
+- Sync zu den Schnitten: 106 cuts: 35% have an onset within 1 frame (chance 40%), 76% within 100 ms, median |offset| 50 ms; 5% land on a strong accent (>= 13 dB over the bed) within 1 frame (chance 8%); 1 met by a whoosh / riser peak; 9 only by a level peak (soft whoosh / swell?); 15 without a hit: 0:09
+- Bildbogen: videos/008-charles-ponzi/qa_sound/sheet.png (mit Read ansehen)
+
+## Earshot-Hörprotokoll
+mix.wav: 0:00.00-8:50.53 (530.5 s). Loudness -14.6 LUFS integrated, true peak -2.3 dBTP, LRA 4.3 LU; loudest 8:16.50-8:19.50 (-11.5 LUFS short-term). 1 stop-down(s)/gap(s): 6:51.10 0.3 s drop. No steady beat grid (pulse clarity 0.14 < 0.15). 9 section(s): 0:00.00-0:35.12 jazz music, vocal chop, confident and cool; 0:35.12-1:25.01 inspirational corporate background music?, vocal chop; 1:25.01-2:56.15 inspirational corporate background music?, vocal chop, confident and cool | voice: voice-over narration; 2:56.15-3:56.56 jazz music, pizzicato strings; 3:56.56-5:13.39 inspirational corporate background music, vocal chop, confident and cool | voice: voice-over narration; 5:13.39-6:34.86 inspirational corporate background music?, vocal chop, confident and cool | also: typewriter (AST) | voice: voice-over narration. 3215 events (6.1/s); 20 tagged (6 ui, 5 voice, 3 key, 3 note, 2 drum, 1 foley; tags are hints). Strongest accents over a running bed: 2:00.87 +32 dB, 0:00.71 +32 dB, 1:33.94 +31 dB. Sync to 106 cuts: 35% have an onset within 1 frame (chance 40%), 76% within 100 ms, median |offset| 50 ms; 5% land on a strong accent (>= 13 dB over the bed) within 1 frame (chance 8%); 1 met by a whoosh / riser peak; 9 only by a level peak (soft whoosh / swell?); 15 without a hit: 0:09.97, 0:18.27, 0:24.03, 1:52.20, 2:04.63, 3:08.03.

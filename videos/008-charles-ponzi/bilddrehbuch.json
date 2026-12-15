@@ -1,0 +1,1913 @@
+[
+ {
+  "satz": "Boston, Juli 1920. Vor einem Bürohaus in der School Street drängen sich Tausende Menschen.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Boston · Juli 1920 · der Fall Charles Ponzi – Zeile 1: Boston, Juli neunzehnhundertzwanzig. Vor einem Bürohaus in d",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 1) – Zeile 1: Boston, Juli neunzehnhundertzwanzig. Vor einem Bürohaus in d",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Sie alle wollen ihr Geld zurück, von einem einzigen Mann: Charles Ponzi. Aber hat er es überhaupt?",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Charles Ponzi – Zeile 2: Sie alle wollen ihr Geld zurück, von einem einzigen Mann: Ch",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:geld",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 2) – Zeile 2: Sie alle wollen ihr Geld zurück, von einem einzigen Mann: Ch",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Ponzi lässt die Schalter öffnen. Er lächelt. Und er zahlt.",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 3) – Zeile 3: Ponzi lässt die Schalter öffnen. Er lächelt. Und er zahlt.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 3) – Zeile 3: Ponzi lässt die Schalter öffnen. Er lächelt. Und er zahlt.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "50 Prozent Gewinn in nur 45 Tagen, das hatte er versprochen.",
+  "sek": 2.8,
+  "zeigt": "Schlagzeile knallt: 50 % IN 45 TAGEN – Zeile 4: Fünfzig Prozent Gewinn in nur fünfundvierzig Tagen, das hatt",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 4) – Zeile 4: Fünfzig Prozent Gewinn in nur fünfundvierzig Tagen, das hatt",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Sein angebliches Geheimnis: ein kleiner Gutschein der Post, kaum mehr wert als eine Briefmarke.",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 5) – Zeile 5: Sein angebliches Geheimnis: ein kleiner Gutschein der Post, ",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:gutschein",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 5: Sein angebliches Geheimnis: ein kleiner Gutschein der Post, ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Wie sammelt ein Mann mit 150 Dollar Startkapital in 8 Monaten fast 10 Millionen Dollar ein? Und welches Foto aus Kanada bringt ihn zu Fall?",
+  "sek": 3.8,
+  "zeigt": "2D-Grafik im Panel: ACHT MONATE · LAUT SUPREME COURT STARTKAPITAL: 150 DOLLAR – Zeile 6: Wie sammelt ein Mann mit hundertfünfzig Dollar Startkapital ",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 6: Wie sammelt ein Mann mit hundertfünfzig Dollar Startkapital ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 6: Wie sammelt ein Mann mit hundertfünfzig Dollar Startkapital ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Heute Nacht erfährst du, wie der Trick funktionierte, wer ihn durchschaute und warum sein Name bis heute für Betrug steht.",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie der Trick funktionierte, wer ih",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 7) – Zeile 7: Heute Nacht erfährst du, wie der Trick funktionierte, wer ih",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 7: Heute Nacht erfährst du, wie der Trick funktionierte, wer ih",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Charles Ponzi und das Geld aus dem Nichts. Das ist die Geschichte der heutigen Nachtausgabe.",
+  "sek": 3.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 8) – Zeile 8: Charles Ponzi und das Geld aus dem Nichts. Das ist die Gesch",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 8) – Zeile 8: Charles Ponzi und das Geld aus dem Nichts. Das ist die Gesch",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0
+ },
+ {
+  "satz": "Er stammt aus Italien und heißt eigentlich Carlo.",
+  "sek": 3.7,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER EINWANDERER – Zeile 9: Er stammt aus Italien und heißt eigentlich Carlo.",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.7,
+  "zeigt": "Erzählkästchen: Italien – Zeile 9: Er stammt aus Italien und heißt eigentlich Carlo.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Am 15. November 1903 legt sein Schiff im Hafen von Boston an.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: 15. NOVEMBER 1903 – Zeile 10: Am fünfzehnten November neunzehnhundertdrei legt sein Schiff",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 10: Am fünfzehnten November neunzehnhundertdrei legt sein Schiff",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Später sagt er, er sei mit 2,5 Dollar in bar angekommen. Und mit einer Million an Hoffnungen.",
+  "sek": 4.0,
+  "zeigt": "Sprechblase: ['Zweieinhalb Dollar in bar.', 'Und eine Million an Hoffnungen.'] – Zeile 11: Später sagt er, er sei mit zweieinhalb Dollar in bar angekom",
+  "animation": "Sprechblase",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 11) – Zeile 11: Später sagt er, er sei mit zweieinhalb Dollar in bar angekom",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Er spült Geschirr, kellnert, malt Schilder. Nichts davon hält lange.",
+  "sek": 2.6,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 12) – Zeile 12: Er spült Geschirr, kellnert, malt Schilder. Nichts davon häl",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 12) – Zeile 12: Er spült Geschirr, kellnert, malt Schilder. Nichts davon häl",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Dann zieht er weiter nach Montreal, in Kanada, und arbeitet bei einer kleinen italienischen Bank.",
+  "sek": 3.6,
+  "zeigt": "2D-Grafik im Panel: DER WEG NACH NORDEN – Zeile 13: Dann zieht er weiter nach Montreal, in Kanada, und arbeitet ",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 13: Dann zieht er weiter nach Montreal, in Kanada, und arbeitet ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Die Bank bricht zusammen. Ihr Chef setzt sich nach Mexiko ab.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Montreal · eine italienische Bank – Zeile 14: Die Bank bricht zusammen. Ihr Chef setzt sich nach Mexiko ab",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 14) – Zeile 14: Die Bank bricht zusammen. Ihr Chef setzt sich nach Mexiko ab",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Ponzi steht ohne Arbeit da. Und er fälscht einen Scheck.",
+  "sek": 2.6,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 15) – Zeile 15: Ponzi steht ohne Arbeit da. Und er fälscht einen Scheck.",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 15: Ponzi steht ohne Arbeit da. Und er fälscht einen Scheck.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Von 1908 bis 1910 sitzt er dafür in Kanada im Gefängnis.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Kanada · 1908 bis 1910 – Zeile 16: Von neunzehnhundertacht bis neunzehnhundertzehn sitzt er daf",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Fahndungsplakat: CARLO PONZI – Zeile 16: Von neunzehnhundertacht bis neunzehnhundertzehn sitzt er daf",
+  "animation": "Fahndungsplakat",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Kaum frei, bringt er 5 Italiener heimlich über die Grenze in die Vereinigten Staaten.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: an der Grenze zu den USA – Zeile 17: Kaum frei, bringt er fünf Italiener heimlich über die Grenze",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 17) – Zeile 17: Kaum frei, bringt er fünf Italiener heimlich über die Grenze",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Wieder zwei Jahre Haft, diesmal im Bundesgefängnis von Atlanta.",
+  "sek": 2.4,
+  "zeigt": "2D-Grafik im Panel: 1908 – 1912 · ZWEIMAL IN HAFT – Zeile 18: Wieder zwei Jahre Haft, diesmal im Bundesgefängnis von Atlan",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:foto",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 18: Wieder zwei Jahre Haft, diesmal im Bundesgefängnis von Atlan",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "1917 ist er zurück in Boston und arbeitet als Angestellter bei einem Händler.",
+  "sek": 3.2,
+  "zeigt": "Zeitsprung-Uhr: 1917 – Zeile 19: Neunzehnhundertsiebzehn ist er zurück in Boston und arbeitet",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: Boston · 1917 – Zeile 19: Neunzehnhundertsiebzehn ist er zurück in Boston und arbeitet",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Im Februar 1908zehn heiratet er Rose Gnecco.",
+  "sek": 3.9,
+  "zeigt": "Erzählkästchen: Februar 1918 – Zeile 20: Im Februar neunzehnhundertachtzehn heiratet er Rose Gnecco.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Ponzi will ein eigenes Geschäft. Bei der Bank Hanover Trust bittet er um einen Kredit über 2000 Dollar.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Hanover Trust · 2.000 Dollar Kredit? – Zeile 21: Ponzi will ein eigenes Geschäft. Bei der Bank Hanover Trust ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 21) – Zeile 21: Ponzi will ein eigenes Geschäft. Bei der Bank Hanover Trust ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 21) – Zeile 21: Ponzi will ein eigenes Geschäft. Bei der Bank Hanover Trust ",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "Die Bank lehnt ab. Im Jahr darauf wird Ponzi genau diese Bank kontrollieren.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: – Zeile 22: Die Bank lehnt ab. Im Jahr darauf wird Ponzi genau diese Ban",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:bank",
+  "kapitel": 9
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 22: Die Bank lehnt ab. Im Jahr darauf wird Ponzi genau diese Ban",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 9
+ },
+ {
+  "satz": "August 1919. In Ponzis Post liegt ein Brief aus Spanien.",
+  "sek": 4.1,
+  "zeigt": "Extrablatt aus der Druckerpresse: DER GUTSCHEIN – Zeile 23: August neunzehnhundertneunzehn. In Ponzis Post liegt ein Bri",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 4.1,
+  "zeigt": "Zeitsprung-Uhr: 1919 – Zeile 23: August neunzehnhundertneunzehn. In Ponzis Post liegt ein Bri",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Darin steckt ein kleiner Zettel: ein internationaler Antwortschein.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: ein internationaler Antwortschein – Zeile 24: Darin steckt ein kleiner Zettel: ein internationaler Antwort",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 24) – Zeile 24: Darin steckt ein kleiner Zettel: ein internationaler Antwort",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Mit so einem Schein bezahlt der Empfänger das Porto für seine Antwort, in einem anderen Land.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: seit 1906 · Porto für die Antwort – Zeile 25: Mit so einem Schein bezahlt der Empfänger das Porto für sein",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 25) – Zeile 25: Mit so einem Schein bezahlt der Empfänger das Porto für sein",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "In Spanien kostet der Schein 30 Centavos. In Amerika tauscht man ihn gegen eine Briefmarke für 5 Cent.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: 30 Centavos  →  Briefmarke für 5 Cent – Zeile 26: In Spanien kostet der Schein dreißig Centavos. In Amerika ta",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 26) – Zeile 26: In Spanien kostet der Schein dreißig Centavos. In Amerika ta",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 26: In Spanien kostet der Schein dreißig Centavos. In Amerika ta",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Ponzi rechnet: Im Ausland billig kaufen, in Amerika teurer eintauschen. Der Unterschied ist Gewinn.",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DIE IDEE · SO RECHNET PONZI – Zeile 27: Ponzi rechnet: Im Ausland billig kaufen, in Amerika teurer e",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 27: Ponzi rechnet: Im Ausland billig kaufen, in Amerika teurer e",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Auf dem Papier klingt das genial. Doch Briefmarken lassen sich nicht einfach wieder in Bargeld verwandeln.",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 28) – Zeile 28: Auf dem Papier klingt das genial. Doch Briefmarken lassen si",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:trick",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 28) – Zeile 28: Auf dem Papier klingt das genial. Doch Briefmarken lassen si",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Ponzi braucht dafür kein echtes Geschäft. Er braucht nur Menschen, die daran glauben.",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 29) – Zeile 29: Ponzi braucht dafür kein echtes Geschäft. Er braucht nur Men",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 29: Ponzi braucht dafür kein echtes Geschäft. Er braucht nur Men",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Im Dezember 1919 gründet er seine Firma, die Securities Exchange Company. Startkapital: 150 Dollar.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Dezember 1919 · Securities Exchange Company – Zeile 30: Im Dezember neunzehnhundertneunzehn gründet er seine Firma, ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 30) – Zeile 30: Im Dezember neunzehnhundertneunzehn gründet er seine Firma, ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Sein Versprechen: 50 Prozent Gewinn in 45 Tagen.",
+  "sek": 2.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 31) – Zeile 31: Sein Versprechen: fünfzig Prozent Gewinn in fünfundvierzig T",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 31: Sein Versprechen: fünfzig Prozent Gewinn in fünfundvierzig T",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Eine gewöhnliche Bank zahlt damals etwa 5 Prozent, und zwar im ganzen Jahr.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: ZINSEN · 1920 – Zeile 32: Eine gewöhnliche Bank zahlt damals etwa fünf Prozent, und zw",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 32: Eine gewöhnliche Bank zahlt damals etwa fünf Prozent, und zw",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Erst kommen nur wenige. Doch sie bekommen ihr Geld pünktlich zurück, mit Gewinn.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: pünktlich · mit Gewinn – Zeile 33: Erst kommen nur wenige. Doch sie bekommen ihr Geld pünktlich",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 33) – Zeile 33: Erst kommen nur wenige. Doch sie bekommen ihr Geld pünktlich",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Was sie nicht wissen: Der Gewinn stammt aus dem Geld der nächsten Anleger.",
+  "sek": 3.2,
+  "zeigt": "2D-Grafik im Panel: DAS SYSTEM – Zeile 34: Was sie nicht wissen: Der Gewinn stammt aus dem Geld der näc",
+  "animation": "Der Plan (`motion` flow)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:trick",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 34: Was sie nicht wissen: Der Gewinn stammt aus dem Geld der näc",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Die Gewinner erzählen es weiter. Vertreter werben neue Kunden und kassieren 10 Prozent Provision.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: 10 % Provision für Vertreter – Zeile 35: Die Gewinner erzählen es weiter. Vertreter werben neue Kunde",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 35) – Zeile 35: Die Gewinner erzählen es weiter. Vertreter werben neue Kunde",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Bald stehen die Menschen Schlange, im Niles Building, School Street 27.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Niles Building · School Street 27 – Zeile 36: Bald stehen die Menschen Schlange, im Niles Building, School",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 36) – Zeile 36: Bald stehen die Menschen Schlange, im Niles Building, School",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Anfang Juli nimmt Ponzi rund 1 Million Dollar ein, jede Woche.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: ANFANG JULI 1920 · LAUT SUPREME COURT RUND EINE MILLION JEDE WOCHE – Zeile 37: Anfang Juli nimmt Ponzi rund eine Million Dollar ein, jede W",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 37: Anfang Juli nimmt Ponzi rund eine Million Dollar ein, jede W",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Er kauft eine Villa mit 12 Zimmern im feinen Vorort Lexington.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Lexington · zwölf Zimmer – Zeile 38: Er kauft eine Villa mit zwölf Zimmern im feinen Vorort Lexin",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 38) – Zeile 38: Er kauft eine Villa mit zwölf Zimmern im feinen Vorort Lexin",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Und er kauft sich die Mehrheit an der Hanover Trust, der Bank, die ihm einst 2000 Dollar verweigert hat.",
+  "sek": 3.0,
+  "zeigt": "Schlagzeile knallt: PONZI KAUFT DIE BANK – Zeile 39: Und er kauft sich die Mehrheit an der Hanover Trust, der Ban",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:bank",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 39) – Zeile 39: Und er kauft sich die Mehrheit an der Hanover Trust, der Ban",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 39) – Zeile 39: Und er kauft sich die Mehrheit an der Hanover Trust, der Ban",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Ganz Boston fragt sich, wie er das macht. Doch einige Leute beginnen nachzurechnen.",
+  "sek": 3.2,
+  "zeigt": "Regen, Schnee, Rauch im Panel (Szene: Zeile 40) – Zeile 40: Ganz Boston fragt sich, wie er das macht. Doch einige Leute ",
+  "animation": "Regen, Schnee, Rauch",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:rechnung",
+  "kapitel": 23
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 40) – Zeile 40: Ganz Boston fragt sich, wie er das macht. Doch einige Leute ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 23
+ },
+ {
+  "satz": "Am 24. Juli 1920 feiert die Zeitung Boston Post Ponzi noch auf der Titelseite.",
+  "sek": 3.3,
+  "zeigt": "Extrablatt aus der Druckerpresse: DIE RECHNUNG – Zeile 41: Am vierundzwanzigsten Juli neunzehnhundertzwanzig feiert die",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Erzählkästchen: Boston Post · 24. Juli 1920 – Zeile 41: Am vierundzwanzigsten Juli neunzehnhundertzwanzig feiert die",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.3,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 41) – Zeile 41: Am vierundzwanzigsten Juli neunzehnhundertzwanzig feiert die",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Sie schätzt sein Vermögen auf 8,5 Millionen Dollar.",
+  "sek": 2.2,
+  "zeigt": "2D-Grafik im Panel: BOSTON POST · 24. JULI 1920 GESCHÄTZTES VERMÖGEN – Zeile 42: Sie schätzt sein Vermögen auf achteinhalb Millionen Dollar.",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 42: Sie schätzt sein Vermögen auf achteinhalb Millionen Dollar.",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Doch Fachleute zweifeln. Der Finanzjournalist Clarence Barron rechnet öffentlich nach.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: Clarence Barron · Finanzjournalist – Zeile 43: Doch Fachleute zweifeln. Der Finanzjournalist Clarence Barro",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 43) – Zeile 43: Doch Fachleute zweifeln. Der Finanzjournalist Clarence Barro",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Laut Barron bräuchte Ponzi 160 Millionen Antwortscheine, um alle Anleger auszuzahlen.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: 160.000.000 Scheine nötig – Zeile 44: Laut Barron bräuchte Ponzi hundertsechzig Millionen Antworts",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 44) – Zeile 44: Laut Barron bräuchte Ponzi hundertsechzig Millionen Antworts",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Im Umlauf sind aber nur rund 27000.",
+  "sek": 3.9,
+  "zeigt": "2D-Grafik im Panel: LAUT CLARENCE BARRON – Zeile 45: Im Umlauf sind aber nur rund siebenundzwanzigtausend.",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:rechnung",
+  "kapitel": 41
+ },
+ {
+  "satz": "Am 26. Juli trifft Ponzi die Behörden. Er stimmt einer Prüfung seiner Bücher zu und nimmt kein neues Geld mehr an.",
+  "sek": 3.2,
+  "zeigt": "Erzählkästchen: 26. Juli 1920 · Prüfung der Bücher – Zeile 46: Am sechsundzwanzigsten Juli trifft Ponzi die Behörden. Er st",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 46) – Zeile 46: Am sechsundzwanzigsten Juli trifft Ponzi die Behörden. Er st",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.2,
+  "zeigt": "Panel-Fahrt im Panel (Szene: Zeile 46) – Zeile 46: Am sechsundzwanzigsten Juli trifft Ponzi die Behörden. Er st",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Am nächsten Morgen stürmen die Anleger die School Street.",
+  "sek": 2.4,
+  "zeigt": "Erzählkästchen: 27. Juli · School Street – Zeile 47: Am nächsten Morgen stürmen die Anleger die School Street.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Schlagzeile knallt: ANSTURM AUF PONZI – Zeile 47: Am nächsten Morgen stürmen die Anleger die School Street.",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Ponzi zahlt aus, laut Gericht in 3 Tagen mehr als 1,5 Millionen Dollar. Die Menge beruhigt sich.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: 26. – 28. JULI 1920 · LAUT GERICHT AUSGEZAHLT IN DREI TAGEN – Zeile 48: Ponzi zahlt aus, laut Gericht in drei Tagen mehr als anderth",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 48: Ponzi zahlt aus, laut Gericht in drei Tagen mehr als anderth",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Doch am 2. August redet sein eigener Pressesprecher, William McMasters.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: 2. August 1920 · William McMasters – Zeile 49: Doch am zweiten August redet sein eigener Pressesprecher, Wi",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 49) – Zeile 49: Doch am zweiten August redet sein eigener Pressesprecher, Wi",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "In der Boston Post nennt er Ponzi hoffnungslos zahlungsunfähig.",
+  "sek": 2.4,
+  "zeigt": "Schlagzeile knallt: HOFFNUNGSLOS PLEITE – Zeile 50: In der Boston Post nennt er Ponzi hoffnungslos zahlungsunfäh",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 50) – Zeile 50: In der Boston Post nennt er Ponzi hoffnungslos zahlungsunfäh",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Am 9. August stoppt die Bankaufsicht alle Schecks von Ponzi bei der Hanover Trust.",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: 9. August · Schecks gestoppt – Zeile 51: Am neunten August stoppt die Bankaufsicht alle Schecks von P",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Panel zerbricht im Panel (Szene: Zeile 51) – Zeile 51: Am neunten August stoppt die Bankaufsicht alle Schecks von P",
+  "animation": "Panel zerbricht",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Zwei Tage später druckt die Boston Post Fotos aus Montreal.",
+  "sek": 2.6,
+  "zeigt": "Erzählkästchen: 11. August 1920 – Zeile 52: Zwei Tage später druckt die Boston Post Fotos aus Montreal.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.6,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 52) – Zeile 52: Zwei Tage später druckt die Boston Post Fotos aus Montreal.",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Sie zeigen Ponzi als Häftling. Der Mann, dem Boston sein Geld anvertraut, ist ein verurteilter Fälscher.",
+  "sek": 3.8,
+  "zeigt": "2D-Grafik im Panel: – Zeile 53: Sie zeigen Ponzi als Häftling. Der Mann, dem Boston sein Gel",
+  "animation": "Fahndungsplakat dreht sich (`motion` flip)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:foto",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 53: Sie zeigen Ponzi als Häftling. Der Mann, dem Boston sein Gel",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Am 12. August stellt sich Ponzi den Bundesbehörden.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: 12. August 1920 – Zeile 54: Am zwölften August stellt sich Ponzi den Bundesbehörden.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Schlagzeile knallt: PONZI IN HAFT – Zeile 54: Am zwölften August stellt sich Ponzi den Bundesbehörden.",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 41
+ },
+ {
+  "satz": "Ein Prüfer geht seine Bücher durch. Zuerst findet er 3 Millionen Dollar Schulden, später sieben.",
+  "sek": 3.4,
+  "zeigt": "Extrablatt aus der Druckerpresse: DAS ERBE – Zeile 55: Ein Prüfer geht seine Bücher durch. Zuerst findet er drei Mi",
+  "animation": "Extrablatt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Erzählkästchen: Prüfer Edwin Pride – Zeile 55: Ein Prüfer geht seine Bücher durch. Zuerst findet er drei Mi",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Taschenlampe im Panel (Szene: Zeile 55) – Zeile 55: Ein Prüfer geht seine Bücher durch. Zuerst findet er drei Mi",
+  "animation": "Taschenlampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Und die Antwortscheine, das Herz des ganzen Geschäfts? Die Prüfer finden Scheine im Wert von 61 Dollar.",
+  "sek": 4.0,
+  "zeigt": "2D-Grafik im Panel: DIE PRÜFUNG · AUGUST 1920 ANTWORTSCHEINE IM BESTAND – Zeile 56: Und die Antwortscheine, das Herz des ganzen Geschäfts? Die P",
+  "animation": "Beute-Zahl (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wie",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 56: Und die Antwortscheine, das Herz des ganzen Geschäfts? Die P",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Rund 40000 Menschen haben Ponzi ihr Geld gegeben.",
+  "sek": 2.2,
+  "zeigt": "Erzählkästchen: rund 40.000 Anleger · Schätzung – Zeile 57: Rund vierzigtausend Menschen haben Ponzi ihr Geld gegeben.",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.2,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 57) – Zeile 57: Rund vierzigtausend Menschen haben Ponzi ihr Geld gegeben.",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Ein halbes Dutzend Banken bricht zusammen. Die Anleger bekommen am Ende weniger als 30 Cent pro Dollar zurück.",
+  "sek": 2.8,
+  "zeigt": "2D-Grafik im Panel: DIE BILANZ · SCHÄTZUNG – Zeile 58: Ein halbes Dutzend Banken bricht zusammen. Die Anleger bekom",
+  "animation": "Zeitungsgrafik",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 58: Ein halbes Dutzend Banken bricht zusammen. Die Anleger bekom",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 58: Ein halbes Dutzend Banken bricht zusammen. Die Anleger bekom",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Im November 1920 bekennt sich Ponzi schuldig, Betrug über die Post. Das Urteil: 5 Jahre Haft.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: November 1920 · Bundesgericht – Zeile 59: Im November neunzehnhundertzwanzig bekennt sich Ponzi schuld",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Schlagzeile knallt: FÜNF JAHRE HAFT – Zeile 59: Im November neunzehnhundertzwanzig bekennt sich Ponzi schuld",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Danach folgen Prozesse in Massachusetts. Erst ein Freispruch, dann eine uneinige Jury, beim dritten Mal verurteilt.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: Massachusetts · 1922 bis 1925 – Zeile 60: Danach folgen Prozesse in Massachusetts. Erst ein Freispruch",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 60) – Zeile 60: Danach folgen Prozesse in Massachusetts. Erst ein Freispruch",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Gegen Kaution frei, versucht er es in Florida mit Grundstücken. Dann flieht er, und wird in New Orleans gefasst.",
+  "sek": 3.0,
+  "zeigt": "2D-Grafik im Panel: 1925 – 1926 · DIE FLUCHT – Zeile 61: Gegen Kaution frei, versucht er es in Florida mit Grundstück",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 61: Gegen Kaution frei, versucht er es in Florida mit Grundstück",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Kamera driftet weiter durchs Panel – Zeile 61: Gegen Kaution frei, versucht er es in Florida mit Grundstück",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "1934 kommt er frei. Am 7. Oktober wird er nach Italien abgeschoben.",
+  "sek": 3.0,
+  "zeigt": "Zeitsprung-Uhr: 1934 – Zeile 62: Neunzehnhundertvierunddreißig kommt er frei. Am siebten Okto",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.0,
+  "zeigt": "Erzählkästchen: Boston · 7. Oktober 1934 – Zeile 62: Neunzehnhundertvierunddreißig kommt er frei. Am siebten Okto",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Rose lässt sich scheiden. Ponzi landet schließlich in Brasilien.",
+  "sek": 2.4,
+  "zeigt": "2D-Grafik im Panel: 1934 – 1949 – Zeile 63: Rose lässt sich scheiden. Ponzi landet schließlich in Brasil",
+  "animation": "Panel-Grafik Karte (`motion` map)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 63: Rose lässt sich scheiden. Ponzi landet schließlich in Brasil",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Im Januar 1949 stirbt er in Rio de Janeiro, in einem Krankenhaus für Arme. Für sein Begräbnis bleiben 75 Dollar.",
+  "sek": 3.1,
+  "zeigt": "Zeitsprung-Uhr: 1949 – Zeile 64: Im Januar neunzehnhundertneunundvierzig stirbt er in Rio de ",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Erzählkästchen: Rio de Janeiro · Januar 1949 – Zeile 64: Im Januar neunzehnhundertneunundvierzig stirbt er in Rio de ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.1,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 64) – Zeile 64: Im Januar neunzehnhundertneunundvierzig stirbt er in Rio de ",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen",
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Die Boston Post erhält für ihre Enthüllung den Pulitzerpreis.",
+  "sek": 2.4,
+  "zeigt": "Schlagzeile knallt: PULITZERPREIS 1921 – Zeile 65: Die Boston Post erhält für ihre Enthüllung den Pulitzerpreis",
+  "animation": "Schlagzeile knallt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.4,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 65) – Zeile 65: Die Boston Post erhält für ihre Enthüllung den Pulitzerpreis",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Und Ponzis Name wird zum Begriff. Ein Ponzi-System bezahlt alte Anleger mit dem Geld von neuen.",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: das Ponzi-System – Zeile 66: Und Ponzis Name wird zum Begriff. Ein Ponzi-System bezahlt a",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 66) – Zeile 66: Und Ponzis Name wird zum Begriff. Ein Ponzi-System bezahlt a",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Fast 90 Jahre später fliegt in New York Bernard Madoff auf. Gleiches Prinzip, nur viel größer.",
+  "sek": 3.8,
+  "zeigt": "Zeitsprung-Uhr: 2008 – Zeile 67: Fast neunzig Jahre später fliegt in New York Bernard Madoff ",
+  "animation": "Zeitsprung-Uhr",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.8,
+  "zeigt": "Erzählkästchen: New York · Dezember 2008 – Zeile 67: Fast neunzig Jahre später fliegt in New York Bernard Madoff ",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "War Ponzi ein Genie, ein Betrüger, oder nur der Erste, der so berühmt wurde?",
+  "sek": 3.4,
+  "zeigt": "2D-Grafik im Panel: DREI DEUTUNGEN – Zeile 68: War Ponzi ein Genie, ein Betrüger, oder nur der Erste, der s",
+  "animation": "Akten-Stapel (`motion` stack)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:deutung",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt im Panel weiter, dann Sprung zum nächsten Panel – Zeile 68: War Ponzi ein Genie, ein Betrüger, oder nur der Erste, der s",
+  "animation": "Panel-Fahrt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Was meinst du: Warum fallen Menschen bis heute auf solche Versprechen herein? Schreib es in die Kommentare.",
+  "sek": 4.0,
+  "zeigt": "Erzählkästchen: Schreib es in die Kommentare – Zeile 69: Was meinst du: Warum fallen Menschen bis heute auf solche Ve",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 4.0,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 69) – Zeile 69: Was meinst du: Warum fallen Menschen bis heute auf solche Ve",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "Abonniere den Kanal und aktiviere die Glocke. Bis zur nächsten Nacht.",
+  "sek": 2.8,
+  "zeigt": "Erzählkästchen: Abonnieren · Glocke aktivieren – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Erzählkästchen",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 55
+ },
+ {
+  "satz": "",
+  "sek": 2.8,
+  "zeigt": "Flackernde Lampe im Panel (Szene: Zeile 70) – Zeile 70: Abonniere den Kanal und aktiviere die Glocke. Bis zur nächst",
+  "animation": "Flackernde Lampe",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 55
+ }
+]

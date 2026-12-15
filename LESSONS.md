@@ -55,6 +55,7 @@
 | 005 | 04.12.2026 | Die Mafia versteckte Heroin in Pizzerien – und das FBI hörte mit (Pizza Connection, Upload So 06.12., 20:00) | 10:15 | 90 (59 Bilder à 0,75 ≈ 44 + 75 Sprachzeilen ≈ 46) |
 | 006 | 08.12.2026 | Der berühmteste Hochstapler der Welt – und seine größte Lüge war sein Leben (Frank Abagnale, Upload Do 10.12., 20:00) | 8:59 | 127 (59 Bilder à 0,75 ≈ 44 + 67 Sprachzeilen ≈ 83) |
 | 007 | 11.12.2026 | Verraten von einem Sandwich: Der größte Diamantenraub der Welt (Antwerpen 2003, Upload So 13.12., 20:00) | 8:51 | ≈ 80 (52 Bilder à 0,75 low + 2 Heros à 1,25 + 69 Sprachzeilen) |
+| 008 | 15.12.2026 | Er versprach 50 % in 45 Tagen – und ganz Boston glaubte ihm (Charles Ponzi, Upload Do 17.12., 20:00) | 8:50 | ≈ 132 (52 Bilder à 0,75 low + 2 Heros + 76 Sprachzeilen ≈ 90) |
 
 ## Ton & Musik mit audiokit (Laurin 18.11.2026)
 Problem: Soundeffekte oft unpassend/billig, Musik zu gleichförmig – Laurin schaut die eigenen Videos nicht zu Ende. vidIQ-Auswertung 18.11.: größter Absprung in den ersten ~30 s; Musik läuft 1,5–3 Min. gleich durch, kein Spannungsaufbau vor Enthüllungen; Passagen von 25–60 s ohne neuen Reiz.
@@ -150,3 +151,12 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 - **True Peak:** render.py lieferte −1,5 dBTP vor, −0,2 dBTP nach AAC → sk.py check Exit 1. Fix ohne Neu-Render: `-af "volume=-0.6dB,alimiter=limit=0.70:attack=1:release=60:level=false" -c:a aac -b:a 256k` → −14,6 LUFS, −2,4 dBTP, earshot weiter launch-grade (loudest 3 s genau 3,0 LU – Grenze!).
 - earshot listen-Extra: `pip` muss mit `--index-url https://pypi.org/simple` laufen (download.pytorch.org ist gesperrt); `matplotlib pillow` für `sk.py check` mitinstallieren.
 - Gemini halluzinierte wieder (Kau-Geräusch, Vögel, Tastatur) – Gegencheck am 20-s-Ausschnitt bestätigte nichts.
+
+## Erkenntnisse aus 008 (15.12.2026)
+- **Länge:** 70 Zeilen / 923 Wörter / 6:56 Sprechzeit → 8:50. 18 Motion-Clips statt Panels (Zähler, Karten, Balken, Flip, Ablauf, Stapel).
+- **Higgsfield:** max. 8 gleichzeitige Jobs gilt für Bild + Stimme zusammen (6 Bilder + 2 Stimmen gingen, 6 + 6 nicht).
+- **Kosten:** Die Schätzung `estimate_audio_cost` (0,69 für ≈ 110 Zeichen) lag weit unter dem echten Verbrauch – Stimme ≈ 1,2 Credits pro Zeile. 40–50 Credits sind mit Eleven v4 und 60–70 Zeilen nicht erreichbar; Laurin muss entscheiden (v4 Turbo, weniger/zusammengefasste Zeilen oder anderes Budget).
+- Sterling: „Scheck(s)“ → „Schick(s)“ (→ „Unterschrift“, „Zahlungen von … Konto“), „spült“ → „spürt“ (→ „wäscht“), „War Ponzi …“ am Satzanfang verschliffen (→ „Wer also war Charles Ponzi wirklich?“), „Und er zahlt“ → „erzahlt“. „Ponzi“, „Hanover Trust“, „Clarence Barron“, „McMasters“, „Securities Exchange Company“, „Massachusetts“ spricht er sauber.
+- Faktencheck-Agent fand: „zweimal freigesprochen“ (Postal Museum) ist vereinfacht – laut Commonwealth v. Ponzi (1926) 1922 Freispruch, 1924 uneinige Jury, 1925 schuldig.
+- Gemini: 3-flash-preview lieferte 429 → gemini-3.8-flash. Erfand wieder ein Geräusch (Nebelhorn).
+- earshot listen-Extra braucht zusätzlich `torch transformers librosa huggingface_hub` aus pypi.org; `earshot critique` und `sk.py check` nicht parallel laufen lassen (Speicher, OOM-Kill).
